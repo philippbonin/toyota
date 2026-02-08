@@ -1,0 +1,54 @@
+<html>
+  <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>Toyota TechDoc</title>
+  <link href ="../../css/contents.css" rel="stylesheet" type="text/css"></link>
+  <link href ="../../css/contents_p.css" rel="stylesheet" type="text/css" media="print"></link>
+  <script src="../../js/jaspa.js"></script>
+  </head>
+		<body onload="seePageAnchor()"><a name="RM0000027XY00SX"></a><table width="100%" cellpadding="0"><tr><td width="93%"><h3>CAN COMMUNICATION SYSTEM &gt; Engine Stop and Start ECU Communication Stop Mode</h3></td><td style="display:none; vertical-align:top;" id="print_button" align="right"><a onClick="window.print();" href="#" class="printIcon"><img border="0" src="../../../../image/print.png"></a></td></tr></table><p><h2>for Preparation <a href="#" onclick="openSeePage('ppr','RM0000027XY00SX');return false;">Click here</a></h2></p><br clear="all"><a name="RM0000027XY00SX_01"></a><h2>DESCRIPTION</h2><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="98%"><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><tr><td align="center">Detection Item<br></td><td align="center">Symptom<br></td><td align="center">Trouble Area<br></td></tr><tr><td>Engine Stop and Start ECU Communication Stop Mode<br></td><td><ol style="list-style-type: disc"><li class="itm">"Stop and Go" is not displayed on "Communication Bus Check" screen of intelligent tester<br></li><li class="itm">Applies to "Engine Stop and Start ECU Communication Stop Mode" in "DTC combination table"<br></li></ol></td><td><ol style="list-style-type: disc"><li class="itm">Power source circuit engine stop and start ECU<br></li><li class="itm">Engine stop and start ECU branch wire and connector<br></li><li class="itm">Engine stop and start ECU<br></li></ol></td></tr></table><br clear="all"><a name="RM0000027XY00SX_02"></a><h2>WIRING DIAGRAM</h2><div class="full"><br><img src="../../img/e195022e01.png" name="E195022E01" alt="E195022E01" border="1" class="full"></div><br clear="all"><br clear="all"><a name="RM0000027XY00SX_03"></a><h2>INSPECTION PROCEDURE</h2><p><dl class="caution"><dt class="cautionTitle">NOTICE:</dt><dt class="cautionTitle"></dt></dl><ol style="list-style-type: disc"><li class="atten3">Turn the ignition switch off before measuring the resistances of CAN main wires and CAN branch wires.<br></li><li class="atten3">After the ignition switch is turned off, check that the key reminder warning system and light reminder warning system are not operating.<br></li><li class="atten3">Before measuring the resistance, leave the vehicle as is for at least 1 minute and do not operate the ignition switch, any other switches, or the doors. If any doors need to be opened in order to check the connectors, open the doors and leave them open.<br></li><li class="atten3">Inspect the fuses for circuits related to this system before performing the following inspection procedure.<br></li></ol></p><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><ol style="list-style-type: disc"><li class="atten4">Operating the ignition switch, any other switches, or a door triggers related ECU and sensor communication on the CAN. This communication will cause the resistance value to change.<br></li><li class="atten4">Even after DTCs are cleared, if a DTC is stored again after driving the vehicle for a while, the malfunction may be occurring due to vibration of the vehicle. In such a case, wiggling the ECUs or wire harness while performing the inspection below will help determine the cause of the malfunction.<br></li></ol></p><a name="RM0000027XY00SX_04_0001"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">1.CHECK CAN BUS LINE FOR DISCONNECTION (ENGINE STOP AND START ECU BRANCH WIRE)</td></tr></table>
+<ol class="s2"><br clear="all" class="beforePng"><br clear="all" class="beforePng"><table class="float"><tr><td><img src="../../img/e191432e03.png" name="E191432E03" alt="E191432E03" border="1" class="half"><br></td></tr></table>
+<li value="1"><p><font class="ptxt">Disconnect the D78 engine stop and start ECU connector.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Measure the resistance according to the value(s) in the table below.</font><br><p><dl class="spec"><dt class="spec">Standard Resistance:</dt><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><tr><td align="center">Tester Connection<br></td><td align="center">Switch Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td align="center">D78-16 (CANH) - D78-17 (CANL)<br></td><td align="center">Ignition switch off<br></td><td align="center">54 to 69 Ω<br></td></tr></table></dd></dl></p><table border="1" cellspacing="0" cellpadding="2" width="45.6%"><caption class="tbl-title"><span>Text in Illustration&nbsp;
+					</span></caption><colgroup align="" width="10%
+
+			"><col align=""></colgroup><colgroup align="" width="90%
+
+			"><col align="left"></colgroup><tr><td align="center">*1<br></td><td>Front view of wire harness connector<br>(to Engine Stop and Start ECU)<br></td></tr></table></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">NG</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">REPAIR OR REPLACE CAN BRANCH WIRE CONNECTED TO ENGINE STOP AND START ECU (CANH, CANL)</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">OK</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM0000027XY00SX_04_0002"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">2.CHECK WIRE HARNESS (ENGINE STOP AND START ECU - BATTERY AND BODY GROUND)</td></tr></table>
+<ol class="s2"><br clear="all" class="beforePng"><br clear="all" class="beforePng"><table class="float"><tr><td><img src="../../img/e191205e02.png" name="E191205E02" alt="E191205E02" border="1" class="half"><br></td></tr></table>
+<li value="1"><p><font class="ptxt">Disconnect the D78 and D79 engine stop and start ECU connector.</font><br>
+<ol class="s3">
+<li><p><font class="ptxt">Measure the resistance according to the value(s) in the table below.</font><br><p><dl class="spec"><dt class="spec">Standard Resistance:</dt><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="40.8%"><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="34%
+
+			"><col align=""></colgroup><tr><td align="center">Tester Connection<br></td><td align="center">Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td align="center">D78-1 (EC) - Body ground<br></td><td align="center">Always<br></td><td align="center">Below 1 Ω<br></td></tr><tr><td align="center">D78-6 (E1) - Body ground<br></td><td align="center">Always<br></td><td align="center">Below 1 Ω<br></td></tr></table></dd></dl></p></p></li>
+<li><p><font class="ptxt">Measure the voltage according to the value(s) in the table below.</font><br><p><dl class="spec"><dt class="spec">Standard Voltage:</dt><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="40.8%"><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><tr><td align="center">Tester Connection<br></td><td align="center">Switch Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td align="center">D79-5 (BATT) - Body ground<br></td><td align="center">Always<br></td><td align="center">11 to 14 V<br></td></tr><tr><td align="center">D79-6 (+B) - Body ground<br></td><td align="center">Ignition switch ON<br></td><td align="center">11 to 14 V<br></td></tr><tr><td align="center">D78-19 (IGSW) - Body ground<br></td><td align="center">Ignition switch ON<br></td><td align="center">11 to 14 V<br></td></tr></table></dd></dl></p><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><caption class="tbl-title"><span>Text in Illustration&nbsp;
+					</span></caption><colgroup align="" width="10%
+
+			"><col align=""></colgroup><colgroup align="" width="90%
+
+			"><col align="left"></colgroup><tr><td align="center">*1<br></td><td>Front view of wire harness connector<br>(to Engine Stop and Start ECU)<br></td></tr></table></p></li></ol></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">NG</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">REPAIR OR REPLACE HARNESS OR CONNECTOR</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-fin" style="border-bottom-width: 0px;">OK</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/fin_down.png"></td><td width="80%"><br></td></tr><tr><td colspan="2"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">REPLACE ENGINE STOP AND START ECU (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000003S2H005X');return false;">Click here</a>)
+&nbsp;
+										</td></tr></table></td></tr></table><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br></body></html>

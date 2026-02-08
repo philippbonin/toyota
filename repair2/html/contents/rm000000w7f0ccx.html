@@ -1,0 +1,32 @@
+<html>
+  <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>Toyota TechDoc</title>
+  <link href ="../../css/contents.css" rel="stylesheet" type="text/css"></link>
+  <link href ="../../css/contents_p.css" rel="stylesheet" type="text/css" media="print"></link>
+  <script src="../../js/jaspa.js"></script>
+  </head>
+		<body onload="seePageAnchor()"><a name="RM000000W7F0CCX"></a><table width="100%" cellspacing="0"><tr><td width="93%"><h1>CONTINUOUSLY VARIABLE TRANSAXLE SYSTEM &gt; INITIALIZATION</h1></td><td style="display:none; vertical-align:top;" id="print_button" align="right"><a onClick="window.print();" href="#" class="printIcon"><img border="0" src="../../../../image/print.png"></a></td></tr></table><p><h2>for Preparation <a href="#" onclick="openSeePage('ppr','RM000000W7F0CCX');return false;"> Click here</a></h2></p><br clear="all" class="beforePng"><a name="RM000000W7F0CCX_z0"></a><p><dl class="caution"><dt class="cautionTitle">NOTICE:</dt><dt class="cautionTitle"></dt></dl><ol style="list-style-type: disc"><li class="atten3">Performing reset memory/initialization will clear the learned values of both the yaw rate and acceleration sensor (deceleration sensor 0 point calibration) and the CVT oil pressure (CVT oil pressure calibration). Make sure to perform reset memory, yaw rate and acceleration sensor 0 point calibration, and CVT oil pressure calibration when replacing any of the parts shown in the following table:<br><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="" width="100%
+
+			"><col align=""></colgroup><tr><td class="atten3" align="center">Replaced Part<br></td></tr><tr><td class="atten3"><ol style="list-style-type: disc"><li class="atten3">Continuously variable transaxle assembly<br></li><li class="atten3">ECM<br></li><li class="atten3">Oil pressure sensor<br></li><li class="atten3">Yaw rate and acceleration sensor<br></li></ol></td></tr></table></li><li class="atten3">After reset memory, always perform yaw rate and acceleration sensor (deceleration sensor 0 point) calibration first, and then the CVT oil pressure calibration.<br></li></ol></p><br clear="all"><a name="RM11T0E___000075L0000111step"></a><table cellspacing="0" border="1" width="100%"><tr><td class="s1">RESET MEMORY</td></tr></table><font class="ptxt"></font>
+<ol class="s2">
+<li><p><font class="ptxt">Perform the reset memory as follows:</font><br><br>
+<ol class="s3">
+<li><p><font class="ptxt">Turn the ignition switch off.</font><br></p></li>
+<li><p><font class="ptxt">Move the shift lever to P and apply the parking brake.</font><br></p></li>
+<li><p><font class="ptxt">Connect the intelligent tester to the DLC3.</font><br></p></li>
+<li><p><font class="ptxt">Turn the ignition switch to ON.</font><br><p><dl class="caution"><dt class="cautionTitle">NOTICE:</dt><dt class="cautionTitle"></dt></dl><dl class="caution"><dd class="caution">Do not start the engine.</dd></dl></p></p></li>
+<li><p><font class="ptxt">Turn the tester on.</font><br></p></li>
+<li><p><font class="ptxt">Perform the Reset Memory procedure from the main menu.</font><br></p></li>
+<li><p><font class="ptxt">Enter the following menus: Powertrain / Engine and ECT / Utility / Reset Memory.</font><br></p></li>
+<li><p><font class="ptxt">Press "Next".</font><br></p></li></ol></p></li>
+<li><p><font class="ptxt">Deceleration Sensor 0 Point Calibration</font><br><p><dl class="caution"><dt class="cautionTitle">NOTICE:</dt><dt class="cautionTitle"></dt></dl><ol style="list-style-type: disc"><li class="atten3">Keep the vehicle stopped, level and stable during the calibration.<br></li><li class="atten3">Make sure that the shift lever is in P.<br></li><li class="atten3">Make sure that the engine is stopped.<br></li><li class="atten3">Make sure that the ignition switch is ON.<br></li><li class="atten3">To prevent idling vibrations, do not start the engine.<br></li></ol></p><br>
+<ol class="s3">
+<li><p><font class="ptxt">Perform the yaw rate and acceleration sensor (deceleration sensor 0 point calibration) as follows:</font><br><font class="ptxt">(1) Turn the ignition switch to ON and wait at least 2 seconds.</font><br><font class="ptxt">Enter the following menus: Powertrain / Engine and ECT / Utility / Deceleration Sensor 0 Point Calibration.*1</font><br><font class="ptxt">Press "Next".*2</font><br><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><ol style="list-style-type: disc"><li class="atten4">When "Complete" is displayed on the screen, the deceleration sensor 0 point calibration is completed.<br></li><li class="atten4">If "Error" is displayed on the screen, the deceleration sensor circuit may have a malfunction.<br></li><li class="atten4">Shaking or vibrating the vehicle during the 0 point calibration may cancel the calibration. If "Error" is displayed on the screen, perform steps *1 and *2 again.<br></li></ol></p></p></li></ol></p></li>
+<li><p><font class="ptxt">CVT Oil Pressure Calibration</font><br><br>
+<ol class="s3">
+<li><p><font class="ptxt">Turn the ignition switch off and wait at least 30 seconds.</font><br></p></li>
+<li><p><font class="ptxt">Turn the ignition switch to ON and wait at least 2 seconds.</font><br><p><dl class="caution"><dt class="cautionTitle">NOTICE:</dt><dt class="cautionTitle"></dt></dl><dl class="caution"><dd class="caution">Do not start the engine.</dd></dl></p></p></li>
+<li><p><font class="ptxt">Start the engine and wait at least 5 seconds.</font><br></p></li>
+<li><p><font class="ptxt">Enter the following menus: Powertrain / Engine and ECT / Utility / CVT Oil Pressure Calibration.</font><br></p></li>
+<li><p><font class="ptxt">Press "Next".</font><br><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><ol style="list-style-type: disc"><li class="atten4">During the CVT oil pressure calibration, the engine idle speed will increase.<br></li><li class="atten4">When "Complete" is displayed on the screen, the CVT oil pressure calibration is completed.<br></li><li class="atten4">The learned values cannot be cleared by only disconnecting and reconnecting the cable to the negative (-) battery terminal.<br></li></ol></p></p></li></ol></p></li></ol><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br></body></html>

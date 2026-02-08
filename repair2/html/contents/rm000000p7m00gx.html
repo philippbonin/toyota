@@ -1,0 +1,157 @@
+<html>
+  <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>Toyota TechDoc</title>
+  <link href ="../../css/contents.css" rel="stylesheet" type="text/css"></link>
+  <link href ="../../css/contents_p.css" rel="stylesheet" type="text/css" media="print"></link>
+  <script src="../../js/jaspa.js"></script>
+  </head>
+		<body onload="seePageAnchor()"><a name="RM000000P7M00GX"></a><table width="100%" cellpadding="0"><tr><td width="93%"><h3>
+								DTC
+								 &nbsp;&nbsp; P0011 &nbsp;&nbsp; Camshaft Position "A" - Timing Over-Advanced or System Performance (Bank 1)</h3></td><td style="display:none; vertical-align:top;" id="print_button" align="right"><a onClick="window.print();" href="#" class="printIcon"><img border="0" src="../../../../image/print.png"></a></td></tr><tr><td width="93%"><h3>
+								DTC
+								 &nbsp;&nbsp; P0012 &nbsp;&nbsp; Camshaft Position "A" - Timing Over-Retarded (Bank 1)</h3></td></tr></table><p><h2>for Preparation <a href="#" onclick="openSeePage('ppr','RM000000P7M00GX');return false;">Click here</a></h2></p><br clear="all"><a name="RM000000P7M00GX_01"></a><h2>DESCRIPTION</h2><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><ol style="list-style-type: disc"><li class="atten4">These DTCs relate to the Camshaft Timing Oil Control Valve (OCV). If DTC P0011 or P0012 is present, check the Variable Valve Timing (VVT) system.<br></li></ol></p><font class="ptxt">The VVT system includes the ECM, OCV and VVT controller. The ECM sends a target duty-cycle control signal to the OCV. This control signal regulates the oil pressure applied to the VVT controller. Camshaft timing control is performed according to engine operating conditions such as intake air volume, throttle valve position and engine coolant temperature. The ECM controls the OCV based on the signals transmitted by several sensors. The VVT controller regulates the intake camshaft angle using oil pressure through the OCV. As a result, the relative positions of the camshaft and crankshaft are optimized, the engine torque and fuel economy improve, and the exhaust emissions decrease under overall driving conditions. The ECM detects the actual intake valve timing using signals from the camshaft and crankshaft position sensors, and perform feedback control. This is how the target intake valve timing is verified by the ECM.</font><br><div class="full"><br><img src="../../img/a209140e01.png" name="A209140E01" alt="A209140E01" border="1" class="full"></div><br clear="all"><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="98%"><colgroup align="" width="15%
+
+			"><col align=""></colgroup><colgroup align="" width="47%
+
+			"><col align=""></colgroup><colgroup align="" width="38%
+
+			"><col align=""></colgroup><tr><td align="center">DTC No.<br></td><td align="center">DTC Detection Condition <br></td><td align="center">Trouble Area<br></td></tr><tr><td align="center">P0011<br></td><td>Relative angle of the camshaft and crankshaft deviates from the standard angle at the advanced VVT side (1-trip detection logic)<br></td><td><ol style="list-style-type: disc"><li class="itm">Valve timing<br></li><li class="itm">Camshaft timing oil control valve (OCV)<br></li><li class="itm">OCV Filter<br></li><li class="itm">Camshaft timing sprocket assembly<br></li><li class="itm">ECM<br></li></ol></td></tr><tr><td align="center">P0012<br></td><td>Relative angle of the camshaft and crankshaft deviates from the standard angle at the retarded VVT side (2-trip detection logic)<br></td><td><ol style="list-style-type: disc"><li class="itm">Valve timing<br></li><li class="itm">Camshaft timing oil control valve (OCV)<br></li><li class="itm">OCV Filter<br></li><li class="itm">Camshaft timing sprocket assembly<br></li><li class="itm">ECM<br></li></ol></td></tr></table><br clear="all"><a name="RM000000P7M00GX_02"></a><h2>WIRING DIAGRAM</h2><font class="ptxt">Refer to DTC P0010 (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000000PDW07HX_07');return false;">Click here</a>).</font><br><br clear="all"><a name="RM000000P7M00GX_03"></a><h2>INSPECTION PROCEDURE</h2><p><dl class="caution"><dt class="cautionTitle">NOTICE:</dt><dt class="cautionTitle"></dt></dl><dl class="caution"><dd class="caution">DTC P0011 or P0012 may be set when foreign object in the engine oil are caught in some parts of the system. The DTC will remain set even if the system returns to normal after a short time. Foreign objects are filtered out by the oil filter.</dd></dl></p><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><dl class="reference"><dd class="reference">Read freeze frame data using an intelligent tester. the ECM records vehicle and driving condition information as freeze frame data the moment a DTC is stored. When troubleshooting, freeze frame data can help determine if the vehicle was moving or stationary, if the engine was warmed up or not, if the air-fuel ratio was lean or rich, and other data from the time the malfunction occurred.</dd></dl></p><a name="RM000000P7M00GX_05_0027"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">1.CHECK ANY OTHER DTCS OUTPUT (IN ADDITION TO P0011 OR P0012)</td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Connect the intelligent tester to the DLC3.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Turn the ignition switch to ON and turn the tester on.</font><br></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Enter the following menus: Powertrain / Engine and ECT / DTC.</font><br></p></li></ol>
+<ol class="s2">
+<li value="4"><p><font class="ptxt">Read DTCs.</font><br><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="94.6%"><caption class="tbl-title"><span>Result&nbsp;
+					</span></caption><colgroup align="" width="50%
+
+			"><col align=""></colgroup><colgroup align="" width="50%
+
+			"><col align=""></colgroup><tr><td align="center">Result<br></td><td align="center">Proceed to<br></td></tr><tr><td align="center">P0011 or P0012<br></td><td align="center">A<br></td></tr><tr><td align="center">P0011 or P0012, and other DTCs<br></td><td align="center">B<br></td></tr></table><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><dl class="reference"><dd class="reference">If any DTCs other than P0011 or P0012 are output, troubleshoot those DTCs first.</dd></dl></p></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">B</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">GO TO DTC CHART (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000000PDF0B1X');return false;">Click here</a>)
+</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">A</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM000000P7M00GX_05_0028"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">2.PERFORM ACTIVE TEST USING INTELLIGENT TESTER (OCV OPERATION)</td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Start the engine and warm it up.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Turn the ignition switch off.</font><br></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Connect the intelligent tester to the DLC3.</font><br></p></li></ol>
+<ol class="s2">
+<li value="4"><p><font class="ptxt">Start the engine and turn the tester on.</font><br></p></li></ol>
+<ol class="s2">
+<li value="5"><p><font class="ptxt">Enter the following menus: Powertrain / Engine and ECT / Active Test / Control the VVT System (Bank1).</font><br></p></li></ol>
+<ol class="s2">
+<li value="6"><p><font class="ptxt">Check the engine speed when operating the OCV using the intelligent tester.</font><br></p></li></ol><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="98%"><caption class="tbl-title"><span>Result&nbsp;
+					</span></caption><colgroup align="" width="50%
+
+			"><col align=""></colgroup><colgroup align="" width="50%
+
+			"><col align=""></colgroup><tr><td align="center">Result<br></td><td align="center">Proceed To<br></td></tr><tr><td align="center">Engine changes from steady idling to rough idling or engine stalling <br></td><td align="center">A<br></td></tr><tr><td align="center">No change in engine speed<br></td><td align="center">B<br></td></tr></table><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-next" style="border-right-width: 0px;">B</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/next_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1"><a href="#RM000000P7M00GX_05_0022">Go to step 5</a></td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">A</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM000000P7M00GX_05_0021"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">3.CHECK VALVE TIMING</td></tr></table><table class="float"><tr><td><img src="../../img/a199329e01.png" name="A199329E01" alt="A199329E01" border="1" class="half"><br></td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Check for looseness or a jumped tooth in the timing chain.</font><br><table border="1" cellspacing="0" cellpadding="2" width="45.6%"><caption class="tbl-title"><span>Text in Illustration&nbsp;
+					</span></caption><colgroup align="" width="20%
+
+			"><col align="left"></colgroup><colgroup align="" width="80%
+
+			"><col align="left"></colgroup><tr><td>*1<br></td><td>Alignment mark<br></td></tr><tr><td>*2<br></td><td>Alignment mark<br></td></tr></table><p><dl class="spec"><dt class="spec">OK:</dt><dd class="spec">The alignment marks of the camshaft timing sprocket and crankshaft pulley align.<br></dd></dl></p></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">NG</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">ADJUST VALVE TIMING (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000001D05002X_01_0027');return false;">Click here</a>)
+</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">OK</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM000000P7M00GX_05_0029"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">4.CHECK WHETHER DTC OUTPUT RECURS (DTC P0011 OR  P0012)</td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Clear the DTC using the intelligent tester.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Start the engine and warm it up.</font><br></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Drive the vehicle for 20 minutes or more.</font><br></p></li></ol>
+<ol class="s2">
+<li value="4"><p><font class="ptxt">Connect the intelligent tester to the DLC3.</font><br></p></li></ol>
+<ol class="s2">
+<li value="5"><p><font class="ptxt">Enter the following menus : Powertrain / Engine and ECT / DTC / Pending.</font><br></p></li></ol>
+<ol class="s2">
+<li value="6"><p><font class="ptxt">Read DTCs.</font><br><p><dl class="spec"><dt class="spec">OK:</dt><dd class="spec">No DTC output.<br></dd></dl></p><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><dl class="reference"><dd class="reference">DTC P0011 or P0012 may be set when foreign objects in the engine oil are caught in some parts of the system. The DTC will remain set even if the system returns to normal after a short time. Foreign objects are filtered out by the oil filter.</dd></dl></p></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-next" style="border-right-width: 0px;">NG</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/next_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1"><a href="#RM000000P7M00GX_05_0022">Go to step 5</a></td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-fin" style="border-bottom-width: 0px;">OK</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/fin_down.png"></td><td width="80%"><br></td></tr><tr><td colspan="2"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">CHECK FOR INTERMITTENT PROBLEMS (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000000PDQ0A4X');return false;">Click here</a>)
+&nbsp;
+										</td></tr></table></td></tr></table><br><a name="RM000000P7M00GX_05_0022"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">5.INSPECT ECM (OCV SIGNAL)</td></tr></table>
+<ol class="s2"><br clear="all" class="beforePng"><br clear="all" class="beforePng"><table class="float"><tr><td><img src="../../img/a120345e03.png" name="A120345E03" alt="A120345E03" border="1" class="half"><br></td></tr></table>
+<li value="1"><p><font class="ptxt">Disconnect the OCV connector.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">While running the engine at idle, check the waveform between the terminals of the OCV connector using the intelligent tester.</font><br><p><dl class="spec"><dt class="spec">Standard Resistance:</dt><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><tr><td align="center">Tester Connection<br></td><td align="center">Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td align="center">C7-1 (OC1+) - C7-2 (OC1-)<br></td><td align="center">Idling<br></td><td align="center">Correct waveform is as shown<br></td></tr></table></dd></dl></p></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Reconnect the OCV connector.</font><br></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-next" style="border-right-width: 0px;">NG</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/next_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1"><a href="#RM000000P7M00GX_05_0026">Go to step 12</a></td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">OK</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM000000P7M00GX_05_0023"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">6.INSPECT OIL CONTROL VALVE FILTER</td></tr></table><table class="float"><tr><td><img src="../../img/a200834.png" name="A200834" alt="A200834" border="1" class="half"><br></td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Remove the OCV filter.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Check that the OCV filter is not clogged.</font><br><p><dl class="spec"><dt class="spec">OK:</dt><dd class="spec">The filter is not clogged.<br></dd></dl></p></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Reinstall the OCV filter.</font><br></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">NG</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">CLEAN OIL CONTROL VALVE FILTER</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">OK</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM000000P7M00GX_05_0024"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">7.INSPECT CAMSHAFT TIMING OIL CONTROL VALVE ASSEMBLY</td></tr></table><table class="float"><tr><td><img src="../../img/a202815e01.png" name="A202815E01" alt="A202815E01" border="1" class="half"><br></td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Remove the OCV.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Apply battery voltage to terminals of the OCV.</font><br></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Check the valve operation.</font><br><p><dl class="spec"><dt class="spec">OK:</dt><dd class="spec">Valve moves quickly.<br></dd></dl></p></p></li></ol>
+<ol class="s2">
+<li value="4"><p><font class="ptxt">Reinstall the OCV.</font><br></p></li></ol><table border="1" cellspacing="0" cellpadding="2" width="48%"><caption class="tbl-title"><span>Result&nbsp;
+					</span></caption><colgroup align="" width="50%
+
+			"><col align=""></colgroup><colgroup align="" width="50%
+
+			"><col align=""></colgroup><tr><td align="center">Result<br></td><td align="center">Proceed to<br></td></tr><tr><td align="center">Outside standard range<br></td><td align="center">A<br></td></tr><tr><td align="center">Within standard range<br></td><td align="center">B<br></td></tr></table><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-next" style="border-right-width: 0px;">B</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/next_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1"><a href="#RM000000P7M00GX_05_0025">Go to step 9</a></td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">A</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM000000P7M00GX_05_0010"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">8.REPLACE CAMSHAFT TIMING OIL CONTROL VALVE ASSEMBLY</td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Replace the OCV (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000000PYH003X');return false;">Click here</a>).</font><br></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">NEXT</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM000000P7M00GX_05_0025"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">9.INSPECT CAMSHAFT TIMING SPROCKET ASSEMBLY</td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Inspect the camshaft timing sprocket assembly.</font><br><p><dl class="spec"><dt class="spec">OK:</dt><dd class="spec">The camshaft timing sprocket assembly rotates smoothly when pressure is applied.<br></dd></dl></p></p></li></ol><table border="1" cellspacing="0" cellpadding="2" width="48%"><caption class="tbl-title"><span>Result&nbsp;
+					</span></caption><colgroup align="" width="50%
+
+			"><col align=""></colgroup><colgroup align="" width="50%
+
+			"><col align=""></colgroup><tr><td align="center">Result<br></td><td align="center">Proceed to<br></td></tr><tr><td align="center">Outside standard range<br></td><td align="center">A<br></td></tr><tr><td align="center">Within standard range<br></td><td align="center">B<br></td></tr></table><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-next" style="border-right-width: 0px;">B</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/next_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1"><a href="#RM000000P7M00GX_05_0030">Go to step 11</a></td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">A</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM000000P7M00GX_05_0011"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">10.REPLACE CAMSHAFT TIMING SPROCKET ASSEMBLY</td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Replace the camshaft timing sprocket assembly (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000001D58002X');return false;">Click here</a>).</font><br></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">NEXT</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM000000P7M00GX_05_0030"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">11.CHECK WHETHER DTC OUTPUT RECURS (DTC P0011 OR P0012)</td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Clear the DTC using the intelligent tester.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Start the engine and warm it up.</font><br></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Drive the vehicle for 20 minutes or more.</font><br></p></li></ol>
+<ol class="s2">
+<li value="4"><p><font class="ptxt">Connect the intelligent tester to the DLC3.</font><br></p></li></ol>
+<ol class="s2">
+<li value="5"><p><font class="ptxt">Enter the following menus: Powertrain / Engine and ECT / DTC / Pending.</font><br></p></li></ol>
+<ol class="s2">
+<li value="6"><p><font class="ptxt">Read DTCs.</font><br><p><dl class="spec"><dt class="spec">OK:</dt><dd class="spec">No DTC output.<br></dd></dl></p><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><dl class="reference"><dd class="reference">DTC P0011 or P0012 may be set when foreign objects in the engine oil are caught in some parts of the system. The DTC will remain set even if the system returns to normal after a short time. Foreign objects are filtered out by the oil filter.</dd></dl></p></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">NG</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">REPLACE ECM (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000000RT7005X');return false;">Click here</a>)
+</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-fin" style="border-bottom-width: 0px;">OK</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/fin_down.png"></td><td width="80%"><br></td></tr><tr><td colspan="2"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">END&nbsp;
+										</td></tr></table></td></tr></table><br><a name="RM000000P7M00GX_05_0026"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">12.CHECK HARNESS AND CONNECTOR (OCV - ECM)</td></tr></table><table class="float"><tr><td><img src="../../img/a200900e01.png" name="A200900E01" alt="A200900E01" border="1" class="half"><br></td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Disconnect the OCV connector.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Disconnect the ECM connector.</font><br></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Measure the resistance according to the value(s) in the table below.</font><br><p><dl class="spec"><dt class="spec">Standard Resistance (Check for Open):</dt><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><tr><td align="center">Tester Connection<br></td><td align="center">Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td align="center">C7-1 (OC1+) - B8-97 (OC1+)<br></td><td align="center">Always<br></td><td align="center">Below 1 Ω<br></td></tr><tr><td align="center">C7-2 (OC1-) - B8-96 (OC1-)<br></td><td align="center">Always<br></td><td align="center">Below 1 Ω<br></td></tr></table></dd></dl></p><p><dl class="spec"><dt class="spec">Standard Resistance (Check for Short):</dt><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><tr><td align="center">Tester Connection<br></td><td align="center">Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td align="center">C7-1 (OC1+) or B8-97 (OC1+) - Body ground<br></td><td align="center">Always<br></td><td align="center">10 kΩ or higher<br></td></tr><tr><td align="center">C7-2 (OC1-) or B8-96 (OC1-) - Body ground<br></td><td align="center">Always<br></td><td align="center">10 kΩ or higher<br></td></tr></table></dd></dl></p><table border="1" cellspacing="0" cellpadding="2" width="45.6%"><caption class="tbl-title"><span>Text in Illustration&nbsp;
+					</span></caption><colgroup align="" width="20%
+
+			"><col align="left"></colgroup><colgroup align="" width="80%
+
+			"><col align="left"></colgroup><tr><td>*1<br></td><td>Front view of wire harness connector:<br>(to OCV)<br></td></tr><tr><td>*2<br></td><td>Front view of wire harness connector:<br>(to ECM)<br></td></tr></table></p></li></ol>
+<ol class="s2">
+<li value="4"><p><font class="ptxt">Reconnect the OCV connector.</font><br></p></li></ol>
+<ol class="s2">
+<li value="5"><p><font class="ptxt">Reconnect the ECM connector.</font><br></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">NG</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">REPAIR OR REPLACE HARNESS OR CONNECTOR</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-fin" style="border-bottom-width: 0px;">OK</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/fin_down.png"></td><td width="80%"><br></td></tr><tr><td colspan="2"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">REPLACE ECM (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000000RT7005X');return false;">Click here</a>)
+&nbsp;
+										</td></tr></table></td></tr></table><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br></body></html>

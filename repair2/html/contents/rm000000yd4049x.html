@@ -1,0 +1,175 @@
+<html>
+  <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>Toyota TechDoc</title>
+  <link href ="../../css/contents.css" rel="stylesheet" type="text/css"></link>
+  <link href ="../../css/contents_p.css" rel="stylesheet" type="text/css" media="print"></link>
+  <script src="../../js/jaspa.js"></script>
+  </head>
+		<body onload="seePageAnchor()"><a name="RM000000YD4049X"></a><table width="100%" cellpadding="0"><tr><td width="93%"><h3>
+								DTC
+								 &nbsp;&nbsp; B2286 &nbsp;&nbsp; Runnable Signal Malfunction</h3></td><td style="display:none; vertical-align:top;" id="print_button" align="right"><a onClick="window.print();" href="#" class="printIcon"><img border="0" src="../../../../image/print.png"></a></td></tr><tr><td width="93%"><h3>
+								DTC
+								 &nbsp;&nbsp; P0335 &nbsp;&nbsp; Crankshaft Position Sensor "A" Circuit</h3></td></tr></table><p><h2>for Preparation <a href="#" onclick="openSeePage('ppr','RM000000YD4049X');return false;">Click here</a></h2></p><br clear="all"><a name="RM000000YD4049X_01"></a><h2>DESCRIPTION</h2><font class="ptxt">The power management control ECU*1 or power source control ECU*2 receives an engine speed signal and information that indicates whether the engine is running or not. It receives the engine speed signal from the ECM via a direct line, and the information about whether the engine is running is received from the ECM via CAN. If the information sent using these 2 methods is inconsistent, this DTC will be stored.</font><br><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><dl class="reference"><dd class="reference">When the power management control ECU*1 or power source control ECU*2 is replaced with a new one and the cable is connected to the negative (-) battery terminal, the power source mode becomes the IG-ON mode. When the battery is removed and reinstalled, the power source mode that was selected when the battery was removed is restored.</dd></dl></p><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="98%"><colgroup align="center" width="20%
+
+			"><col align=""></colgroup><colgroup align="center" width="40%
+
+			"><col align=""></colgroup><colgroup align="center" width="40%
+
+			"><col align=""></colgroup><tr><td>DTC No.<br></td><td>DTC Detection Condition<br></td><td>Trouble Area<br></td></tr><tr><td>B2286<br></td><td align="left">Information received by the power management control ECU*1 or power source control ECU*2 via a direct line from the ECM and information received from the ECM via CAN is inconsistent.<br></td><td align="left"><ol style="list-style-type: disc"><li class="itm">AM2 No. 2 fuse<br></li><li class="itm">MAIN fuse<br></li><li class="itm">Power management control ECU*1<br></li><li class="itm">Power source control ECU*2<br></li><li class="itm">SFI system<br></li><li class="itm">ECD system<br></li><li class="itm">Wire harness or connector<br></li></ol></td></tr></table><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="98%"><colgroup align="center" width="20%
+
+			"><col align=""></colgroup><colgroup align="center" width="40%
+
+			"><col align=""></colgroup><colgroup align="center" width="40%
+
+			"><col align=""></colgroup><tr><td>DTC No.<br></td><td>DTC Detection Condition<br></td><td>Trouble Area<br></td></tr><tr><td>P0335<br></td><td align="left">Information received by the power management control ECU*1 or power source control ECU*2 via a direct line from the ECM and information received from the ECM via CAN is inconsistent.<br></td><td align="left"><ol style="list-style-type: disc"><li class="itm">Wire harness or connector<br></li></ol></td></tr></table><font class="ptxt">*1: for 1KR-FE and 1NR-FE</font><br><font class="ptxt">*2: for 1ND-TV</font><br><br clear="all"><a name="RM000000YD4049X_02"></a><h2>WIRING DIAGRAM</h2><div class="full"><br><img src="../../img/b213284e02.png" name="B213284E02" alt="B213284E02" border="1" class="full"></div><br clear="all"><br clear="all"><a name="RM000000YD4049X_03"></a><h2>INSPECTION PROCEDURE</h2><p><dl class="caution"><dt class="cautionTitle">NOTICE:</dt><dt class="cautionTitle"></dt></dl><dl class="caution"><dd class="caution">Inspect the fuses for circuits related to this system before performing the following inspection procedure.</dd></dl></p><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><dl class="reference"><dd class="reference">Check the connector connections and terminals to make sure that there are no abnormalities such as loose connections, deformation, etc.</dd></dl></p><a name="RM000000YD4049X_07_0045"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">1.CHECK HARNESS AND CONNECTOR (POWER SOURCE)
+</td></tr></table><table class="float"><tr><td><img src="../../img/c185500e33.png" name="C185500E33" alt="C185500E33" border="1" class="half"><br></td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Disconnect the D38 or D73 ECU connector.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Measure the voltage according to the value(s) in the table below.</font><br>
+<ol class="s3">
+<li><p><font class="ptxt">for 1KR-FE and 1NR-FE</font><br><p><dl class="spec"><dt class="spec">Standard Voltage:</dt><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="40.8%"><colgroup align="" width="40%
+
+			"><col align=""></colgroup><colgroup align="" width="27%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><tr><td align="center">Tester Connection<br></td><td align="center">Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td align="center">D38-2 (AM21) - Body ground<br></td><td rowspan="2" align="center">Always<br></td><td rowspan="2" align="center">9.5 to 16 V<br></td></tr><tr><td align="center">D38-1 (AM22) - Body ground<br></td></tr></table></dd></dl></p><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><caption class="tbl-title"><span>Text in Illustration&nbsp;
+					</span></caption><colgroup align="" width="10%
+
+			"><col align=""></colgroup><colgroup align="" width="90%
+
+			"><col align="right"></colgroup><tr><td align="center">*A<br></td><td align="left">for 1KR-FE and 1NR-FE<br></td></tr><tr><td align="center">*B<br></td><td align="left">for 1ND-TV<br></td></tr><tr><td align="center">*1<br></td><td align="left">Rear view of wire harness connector<br>(to Power Management Control ECU) (for 1KR-FE and 1NR-FE)<br></td></tr><tr><td align="center">*2<br></td><td align="left">Rear view of wire harness connector<br>(to Power Source Control ECU) (for 1ND-TV)<br></td></tr></table></p></li>
+<li><p><font class="ptxt">for 1ND-TV</font><br><p><dl class="spec"><dt class="spec">Standard Voltage:</dt><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="40.8%"><colgroup align="" width="40%
+
+			"><col align=""></colgroup><colgroup align="" width="27%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><tr><td align="center">Tester Connection<br></td><td align="center">Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td align="center">D73-2 (AM21) - Body ground<br></td><td rowspan="2" align="center">Always<br></td><td rowspan="2" align="center">9.5 to 16 V<br></td></tr><tr><td align="center">D73-1 (AM22) - Body ground<br></td></tr></table></dd></dl></p></p></li></ol></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">NG</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">REPAIR OR REPLACE HARNESS OR CONNECTOR</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">OK</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM000000YD4049X_07_0046"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">2.CHECK HARNESS AND CONNECTOR (GROUND)
+</td></tr></table><table class="float"><tr><td><img src="../../img/c185500e34.png" name="C185500E34" alt="C185500E34" border="1" class="half"><br></td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Disconnect the D38 or D73 ECU connector.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Measure the resistance according to the value(s) in the table below.</font><br>
+<ol class="s3">
+<li><p><font class="ptxt">for 1KR-FE and 1NR-FE</font><br><p><dl class="spec"><dt class="spec">Standard Resistance:</dt><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="40.8%"><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="34%
+
+			"><col align=""></colgroup><tr><td align="center">Tester Connection<br></td><td align="center">Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td align="center">D38-6 (GND) - Body ground<br></td><td rowspan="2" align="center">Always<br></td><td rowspan="2" align="center">Below 1 Ω<br></td></tr><tr><td align="center">D38-5 (GND2) - Body ground<br></td></tr></table></dd></dl></p><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><caption class="tbl-title"><span>Text in Illustration&nbsp;
+					</span></caption><colgroup align="" width="10%
+
+			"><col align=""></colgroup><colgroup align="" width="90%
+
+			"><col align=""></colgroup><tr><td align="center">*A<br></td><td>for 1KR-FE and 1NR-FE<br></td></tr><tr><td align="center">*B<br></td><td>for 1ND-TV<br></td></tr><tr><td align="center">*1<br></td><td>Rear view of wire harness connector<br>(to Power Management Control ECU) (for 1KR-FE and 1NR-FE)<br></td></tr><tr><td align="center">*2<br></td><td>Rear view of wire harness connector<br>(to Power Source Control ECU) (for 1ND-TV)<br></td></tr></table></p></li>
+<li><p><font class="ptxt">for 1ND-TV</font><br><p><dl class="spec"><dt class="spec">Standard Resistance:</dt><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="40.8%"><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="34%
+
+			"><col align=""></colgroup><tr><td align="center">Tester Connection<br></td><td align="center">Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td align="center">D73-6 (GND) - Body ground<br></td><td rowspan="2" align="center">Always<br></td><td rowspan="2" align="center">Below 1 Ω<br></td></tr><tr><td align="center">D73-5 (GND2) - Body ground<br></td></tr></table></dd></dl></p></p></li></ol></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">NG</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">REPAIR OR REPLACE HARNESS OR CONNECTOR</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">OK</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM000000YD4049X_07_0012"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">3.CHECK HARNESS AND CONNECTOR (ECU - ECM)</td></tr></table><table class="float"><tr><td><img src="../../img/b213289e02.png" name="B213289E02" alt="B213289E02" border="1" class="half"><br></td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Replace the D36 or D72 ECU connector.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Replace the A18 or A19 ECM connector.</font><br></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Measure the resistance according to the value(s) in the table below.</font><br>
+<ol class="s3">
+<li><p><font class="ptxt">for 1KR-FE and 1NR-FE</font><br><p><dl class="spec"><dt class="spec">Standard Resistance:</dt><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="40.8%"><colgroup align="" width="40%
+
+			"><col align=""></colgroup><colgroup align="" width="27%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><tr><td align="center">Tester Connection<br></td><td align="center">Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td align="center">D36-4 (NE) - A18-39 (NEO)<br></td><td rowspan="2" align="center">Always<br></td><td align="center">Below 1 Ω<br></td></tr><tr><td align="center">D36-4 (NE) - Body ground<br></td><td align="center">10 kΩ or higher<br></td></tr></table></dd></dl></p><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><caption class="tbl-title"><span>Text in Illustration&nbsp;
+					</span></caption><colgroup align="" width="10%
+
+			"><col align=""></colgroup><colgroup align="" width="90%
+
+			"><col align="right"></colgroup><tr><td align="center">*A<br></td><td align="left">for 1KR-FE and 1NR-FE<br></td></tr><tr><td align="center">*B<br></td><td align="left">for 1ND-TV<br></td></tr><tr><td align="center">*1<br></td><td align="left">Rear view of wire harness connector<br>(to Power Management Control ECU) (for 1KR-FE and 1NR-FE)<br></td></tr><tr><td align="center">*2<br></td><td align="left">Rear view of wire harness connector<br>(to Power Source Control ECU) (for 1ND-TV)<br></td></tr><tr><td align="center">*3<br></td><td align="left">Front view of wire harness connector<br>(to ECM)<br></td></tr></table></p></li>
+<li><p><font class="ptxt">for 1ND-TV</font><br><p><dl class="spec"><dt class="spec">Standard Resistance:</dt><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="40.8%"><colgroup align="" width="40%
+
+			"><col align=""></colgroup><colgroup align="" width="27%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><tr><td align="center">Tester Connection<br></td><td align="center">Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td align="center">D72-4 (NE) - A19-79 (NEO)<br></td><td rowspan="2" align="center">Always<br></td><td align="center">Below 1 Ω<br></td></tr><tr><td align="center">D72-4 (NE) - Body ground<br></td><td align="center">10 kΩ or higher<br></td></tr></table></dd></dl></p></p></li></ol></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">NG</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">REPAIR OR REPLACE HARNESS OR CONNECTOR</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">OK</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM000000YD4049X_07_0039"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">4.READ VALUE USING INTELLIGENT TESTER (ENGINE CONDITION)</td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Connect the intelligent tester to the DLC3.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Turn the engine switch on (IG).</font><br></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Turn the intelligent tester on.</font><br></p></li></ol>
+<ol class="s2">
+<li value="4"><p><font class="ptxt">Enter the following menus: Body / Power Source Control / Data List.</font><br></p></li></ol>
+<ol class="s2">
+<li value="5"><p><font class="ptxt">Read the Data List according to the display on the intelligent tester.</font><br><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="94.6%"><caption class="tbl-title"><span>Power Source Control&nbsp;
+					</span></caption><colgroup align="center" width="25%
+
+			"><col align=""></colgroup><colgroup align="center" width="25%
+
+			"><col align=""></colgroup><colgroup align="center" width="25%
+
+			"><col align=""></colgroup><colgroup align="center" width="25%
+
+			"><col align=""></colgroup><tr><td>Tester Display<br></td><td>Measurement Item/Range<br></td><td>Normal Condition<br></td><td>Diagnostic Note<br></td></tr><tr><td>Engine Condition<br></td><td>Engine condition/Stop or Run<br></td><td>Stop: Engine is stopped<br>Run: Engine is running<br></td><td>-<br></td></tr></table><p><dl class="spec"><dt class="spec">OK:</dt><dd class="spec">Stop (engine is stopped) and Run (engine is running) appear on the screen.<br></dd></dl></p><table border="1" cellspacing="0" cellpadding="2" width="45.6%"><caption class="tbl-title"><span>Result&nbsp;
+					</span></caption><colgroup align="" width="50%
+
+			"><col align=""></colgroup><colgroup align="" width="50%
+
+			"><col align=""></colgroup><tr><td align="center">Result<br></td><td align="center">Proceed to<br></td></tr><tr><td align="center">OK (for 1KR-FE)<br></td><td align="center">A<br></td></tr><tr><td align="center">NG (for 1KR-FE and 1NR-FE)<br></td><td align="center">B<br></td></tr><tr><td align="center">OK (for 1NR-FE)<br></td><td align="center">C<br></td></tr><tr><td align="center">OK (for 1ND-TV)<br></td><td align="center">D<br></td></tr><tr><td align="center">NG (for 1ND-TV)<br></td><td align="center">E<br></td></tr></table></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-next" style="border-right-width: 0px;">B</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/next_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1"><a href="#RM000000YD4049X_07_0040">Go to step 5</a></td></tr></table></td></tr><tr><td height="4px"></td></tr><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">C</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">GO TO SFI SYSTEM (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000000PD90COX');return false;">Click here</a>)
+</td></tr></table></td></tr><tr><td height="4px"></td></tr><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">D</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">GO TO ECD SYSTEM (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000000PD90BKX');return false;">Click here</a>)
+</td></tr></table></td></tr><tr><td height="4px"></td></tr><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-next" style="border-right-width: 0px;">E</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/next_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1"><a href="#RM000000YD4049X_07_0022">Go to step 6</a></td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-fin" style="border-bottom-width: 0px;">A</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/fin_down.png"></td><td width="80%"><br></td></tr><tr><td colspan="2"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">GO TO SFI SYSTEM (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000000PD909KX');return false;">Click here</a>)
+&nbsp;
+										</td></tr></table></td></tr></table><br><a name="RM000000YD4049X_07_0040"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">5.INSPECT POWER MANAGEMENT CONTROL ECU</td></tr></table>
+<ol class="s2"><br clear="all" class="beforePng"><br clear="all" class="beforePng"><table class="float"><tr><td><img src="../../img/b211613e07.png" name="B211613E07" alt="B211613E07" border="1" class="half"><br></td></tr></table>
+<li value="1"><p><font class="ptxt">Reconnect the power management control ECU connectors.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Connect an oscilloscope to terminal D36-4 (NE) and body ground.</font><br></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Check the signal waveform according to the condition(s) in the table below.</font><br><p><dl class="spec"><dt class="spec">OK:</dt><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="34%
+
+			"><col align=""></colgroup><tr><td align="center">Tester Connection<br></td><td align="center">Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td rowspan="2" align="center">D36-4 (NE) - Body ground<br></td><td align="center">Engine is stopped<br></td><td align="center">No pulse generated<br></td></tr><tr><td align="center">Engine is running<br></td><td align="center">Pulse generated<br>(1000 rpm: 200 Hz)<br></td></tr></table></dd></dl></p><table border="1" cellspacing="0" cellpadding="2" width="45.6%"><caption class="tbl-title"><span>Text in Illustration&nbsp;
+					</span></caption><colgroup align="" width="10%
+
+			"><col align=""></colgroup><colgroup align="" width="90%
+
+			"><col align="right"></colgroup><tr><td align="center">*1<br></td><td align="left">Rear view of wire harness connector<br>(to Power Management Control ECU)<br></td></tr></table><table border="1" cellspacing="0" cellpadding="2" width="45.6%"><caption class="tbl-title"><span>Result&nbsp;
+					</span></caption><colgroup align="" width="50%
+
+			"><col align=""></colgroup><colgroup align="" width="50%
+
+			"><col align=""></colgroup><tr><td align="center">Result<br></td><td align="center">Proceed to<br></td></tr><tr><td align="center">OK<br></td><td align="center">A<br></td></tr><tr><td align="center">NG (for 1KR-FE)<br></td><td align="center">B<br></td></tr><tr><td align="center">NG (for 1NR-FE)<br></td><td align="center">C<br></td></tr></table></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">B</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">GO TO SFI SYSTEM (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000000PD909KX');return false;">Click here</a>)
+</td></tr></table></td></tr><tr><td height="4px"></td></tr><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">C</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">GO TO SFI SYSTEM (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000000PD90COX');return false;">Click here</a>)
+</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-fin" style="border-bottom-width: 0px;">A</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/fin_down.png"></td><td width="80%"><br></td></tr><tr><td colspan="2"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">REPLACE POWER MANAGEMENT CONTROL ECU (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000003TOH000X');return false;">Click here</a>)
+&nbsp;
+										</td></tr></table></td></tr></table><br><a name="RM000000YD4049X_07_0022"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">6.INSPECT POWER SOURCE CONTROL ECU</td></tr></table>
+<ol class="s2"><br clear="all" class="beforePng"><br clear="all" class="beforePng"><table class="float"><tr><td><img src="../../img/b211613e08.png" name="B211613E08" alt="B211613E08" border="1" class="half"><br></td></tr></table>
+<li value="1"><p><font class="ptxt">Reconnect the power management control ECU connectors.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Connect an oscilloscope to terminal D72-4 (NE) and body ground.</font><br></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Check the signal waveform according to the condition(s) in the table below.</font><br><p><dl class="spec"><dt class="spec">OK:</dt><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="34%
+
+			"><col align=""></colgroup><tr><td align="center">Tester Connection<br></td><td align="center">Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td rowspan="2" align="center">D72-4 (NE) - Body ground<br></td><td align="center">Engine is stopped<br></td><td align="center">No pulse generated<br></td></tr><tr><td align="center">Engine is running<br></td><td align="center">Pulse generated<br>(1000 rpm: 200 Hz)<br></td></tr></table></dd></dl></p><table border="1" cellspacing="0" cellpadding="2" width="45.6%"><caption class="tbl-title"><span>Text in Illustration&nbsp;
+					</span></caption><colgroup align="" width="10%
+
+			"><col align=""></colgroup><colgroup align="" width="90%
+
+			"><col align="right"></colgroup><tr><td align="center">*1<br></td><td align="left">Rear view of wire harness connector<br>(to Power Source Control ECU)<br></td></tr></table></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">NG</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">GO TO ECD SYSTEM (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000000PD90BKX');return false;">Click here</a>)
+</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-fin" style="border-bottom-width: 0px;">OK</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/fin_down.png"></td><td width="80%"><br></td></tr><tr><td colspan="2"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">REPLACE POWER SOURCE CONTROL ECU (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000003TOH001X');return false;">Click here</a>)
+&nbsp;
+										</td></tr></table></td></tr></table><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br></body></html>

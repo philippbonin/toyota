@@ -1,0 +1,52 @@
+<html>
+  <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>Toyota TechDoc</title>
+  <link href ="../../css/contents.css" rel="stylesheet" type="text/css"></link>
+  <link href ="../../css/contents_p.css" rel="stylesheet" type="text/css" media="print"></link>
+  <script src="../../js/jaspa.js"></script>
+  </head>
+		<body onload="seePageAnchor()"><a name="RM000000PF50ICX"></a><table width="100%" cellpadding="0"><tr><td width="93%"><h3>
+								DTC
+								 &nbsp;&nbsp; P0116 &nbsp;&nbsp; Engine Coolant Temperature Circuit Range / Performance Problem</h3></td><td style="display:none; vertical-align:top;" id="print_button" align="right"><a onClick="window.print();" href="#" class="printIcon"><img border="0" src="../../../../image/print.png"></a></td></tr></table><p><h2>for Preparation <a href="#" onclick="openSeePage('ppr','RM000000PF50ICX');return false;">Click here</a></h2></p><br clear="all"><a name="RM000000PF50ICX_01"></a><h2>DESCRIPTION</h2><font class="ptxt">A thermistor is built into the Engine Coolant Temperature (ECT) sensor and it changes its resistance value according to the engine coolant temperature.</font><br><font class="ptxt">The structure of the sensor and connection to the ECM is the same as the intake air temperature sensor.</font><br><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="98%"><caption class="tbl-title"><span>P0116&nbsp;
+					</span></caption><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><tr><td align="center">DTC Detection Drive Pattern<br></td><td align="center">DTC Detection Condition<br></td><td align="center">Trouble Area<br></td></tr><tr><td rowspan="2">DTC P0116 is set when the vehicle idles for more than 5 minutes after driving in 3rd gear at a vehicle speed of 60 km/h (37 mph) or more for more than 10 minutes.<br></td><td>When engine coolant temperature is less than 35&deg;C (95&deg;F) at engine start, engine coolant temperature change in 60 seconds is less than 1&deg;C (1.8&deg;F) on the engine coolant temperature sensor while the engine is at high load.<br>(2 trip detection logic)<br></td><td rowspan="2"><ol style="list-style-type: disc"><li class="itm">Engine coolant temperature sensor<br></li><li class="itm">ECM<br></li></ol></td></tr><tr><td>When engine coolant temperature is more than 98&deg;C (208&deg;F) at engine start, engine coolant temperature sensor shows a change of less than 3&deg;C (5.4&deg;F) in 240 seconds while the engine load is equal to that when the engine is idling<br>(2 trip detection logic and the MIL is not illuminated)<br></td></tr></table><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="98%"><caption class="tbl-title"><span>Related Data List&nbsp;
+					</span></caption><colgroup align="" width="50%
+
+			"><col align=""></colgroup><colgroup align="" width="50%
+
+			"><col align=""></colgroup><tr><td align="center">DTC No.<br></td><td align="center">Data List<br></td></tr><tr><td align="center">P0116<br></td><td>Coolant Temp<br></td></tr></table><br clear="all"><a name="RM000000PF50ICX_08"></a><h2>INSPECTION PROCEDURE</h2><p><dl class="caution"><dt class="cautionTitle">NOTICE:</dt><dt class="cautionTitle"></dt></dl><dl class="caution"><dd class="caution">When replacing the ECM, the ECM needs Registration and Initialization (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000000THX03VX');return false;">Click here</a>).</dd></dl></p><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><ol style="list-style-type: disc"><li class="atten4">When the ECM must be replaced, before replacing the ECM, perform the "Learning Values Save" function using the intelligent tester. Then after installing the new ECM, perform all of the initializations/registrations for the "Learning Values Write" function by following the instructions shown on the tester display. <br></li><li class="atten4">Read freeze frame data using the intelligent tester. Freeze frame data records the engine condition when malfunctions are detected. When troubleshooting, freeze frame data can help determine if the vehicle was moving or stationary, if the engine was warmed up or not, and other data from the time the malfunction occurred.<br></li></ol></p><a name="RM000000PF50ICX_09_0013"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">1.CHECK ANY OTHER DTCS OUTPUT (IN ADDITION TO DTC P0116)</td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Connect the intelligent tester to the DLC3.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Turn the ignition switch to ON and turn the tester on.</font><br></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Enter the following menus: Powertrain / Engine and ECT / DTC.</font><br></p></li></ol>
+<ol class="s2">
+<li value="4"><p><font class="ptxt">Read the DTCs.</font><br><table border="1" cellspacing="0" cellpadding="2" width="45.6%"><caption class="tbl-title"><span>Result&nbsp;
+					</span></caption><colgroup align="" width="70%
+
+			"><col align=""></colgroup><colgroup align="" width="30%
+
+			"><col align=""></colgroup><tr><td align="center">Result<br></td><td align="center">Proceed to<br></td></tr><tr><td align="center">P0116<br></td><td align="center">A<br></td></tr><tr><td align="center">P0116 and other DTCs<br></td><td align="center">B<br></td></tr></table></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">B</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">GO TO DTC CHART (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000003RTA00IX');return false;">Click here</a>)
+</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">A</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM000000PF50ICX_09_0001"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">2.REPLACE ENGINE COOLANT TEMPERATURE SENSOR</td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Replace the engine coolant temperature sensor (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000001QE8005X');return false;">Click here</a>).</font><br></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">NEXT</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM000000PF50ICX_09_0002"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">3.CONFIRM WHETHER MALFUNCTION HAS BEEN SUCCESSFULLY REPAIRED</td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Connect the intelligent tester to the DLC3.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Clear the DTCs (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000000TII01VX');return false;">Click here</a>).</font><br></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Turn the ignition switch off.</font><br></p></li></ol>
+<ol class="s2">
+<li value="4"><p><font class="ptxt">After starting the engine, drive the vehicle with 3rd gear at a vehicle speed of 60 km/h (37 mph) or more for more than 10 minutes.</font><br></p></li></ol>
+<ol class="s2">
+<li value="5"><p><font class="ptxt">Allow the engine to idle for 5 minutes or more.</font><br></p></li></ol>
+<ol class="s2">
+<li value="6"><p><font class="ptxt">Confirm that the DTC is not output again.</font><br></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-fin" style="border-bottom-width: 0px;">NEXT</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/fin_down.png"></td><td width="80%"><br></td></tr><tr><td colspan="2"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">END&nbsp;
+										</td></tr></table></td></tr></table><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br></body></html>

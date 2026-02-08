@@ -1,0 +1,169 @@
+<html>
+  <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>Toyota TechDoc</title>
+  <link href ="../../css/contents.css" rel="stylesheet" type="text/css"></link>
+  <link href ="../../css/contents_p.css" rel="stylesheet" type="text/css" media="print"></link>
+  <script src="../../js/jaspa.js"></script>
+  </head>
+		<body onload="seePageAnchor()"><a name="RM000001GUS012X"></a><table width="100%" cellspacing="0"><tr><td width="93%"><h1>ENGINE IMMOBILISER SYSTEM (w/o Entry and Start System) &gt; TERMINALS OF ECU</h1></td><td style="display:none; vertical-align:top;" id="print_button" align="right"><a onClick="window.print();" href="#" class="printIcon"><img border="0" src="../../../../image/print.png"></a></td></tr></table><p><h2>for Preparation <a href="#" onclick="openSeePage('ppr','RM000001GUS012X');return false;"> Click here</a></h2></p><br clear="all" class="beforePng"><a name="RM000001GUS012X_z0"></a><br clear="all"><a name="RM11T0E___00001JN0000011step"></a><table cellspacing="0" border="1" width="100%"><tr><td class="s1">CHECK TRANSPONDER KEY AMPLIFIER</td></tr></table><font class="ptxt"></font>
+<ol class="s2"><br clear="all" class="beforePng"><br clear="all" class="beforePng">
+<li><p><font class="ptxt">Disconnect the D31 amplifier connector and measure the resistance according to the value(s) in the table below.</font><br><div class="full"><br><img src="../../img/b065593e44.png" name="B065593E44" alt="B065593E44" border="1" class="full"></div><br clear="all"><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="93%"><colgroup align="" width="25%
+
+			"><col align=""></colgroup><colgroup align="" width="15%
+
+			"><col align=""></colgroup><colgroup align="" width="18%
+
+			"><col align=""></colgroup><colgroup align="" width="25%
+
+			"><col align=""></colgroup><colgroup align="" width="17%
+
+			"><col align=""></colgroup><tr><td align="center">Terminal No. (Symbol)<br></td><td align="center">Wiring Color<br></td><td align="center">Terminal Description<br></td><td align="center">Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td align="center">D31-7 (AGND) - Body ground<br></td><td align="center">R - Body ground<br></td><td align="center">Ground<br></td><td align="center">Always<br></td><td align="center">Below 1 Ω<br></td></tr></table><font class="ptxt">If the result is not as specified, there may be a malfunction on the wire harness side.</font><br></p></li>
+<li><p><font class="ptxt">Reconnect the D31 amplifier connector and measure the voltage according to the value(s) in the table below.</font><br><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="93%"><colgroup align="" width="25%
+
+			"><col align=""></colgroup><colgroup align="" width="15%
+
+			"><col align=""></colgroup><colgroup align="" width="18%
+
+			"><col align=""></colgroup><colgroup align="" width="25%
+
+			"><col align=""></colgroup><colgroup align="" width="17%
+
+			"><col align=""></colgroup><tr><td align="center">Terminal No. (Symbol)<br></td><td align="center">Wiring Color<br></td><td align="center">Terminal Description<br></td><td align="center">Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td rowspan="2" align="center">D31-1 (VC5) - D31-7 (AGND)<br></td><td rowspan="2" align="center">Y - R<br></td><td rowspan="2" align="center">Power source<br></td><td align="center">No key is in ignition key cylinder<br></td><td align="center">Below 1 V<br></td></tr><tr><td align="center">Key is in ignition key cylinder<br></td><td align="center">4.6 to 5.4 V<br></td></tr><tr><td rowspan="2" align="center">D31-4 (CODE) - D31-7 (AGND)<br></td><td rowspan="2" align="center">L - R<br></td><td rowspan="2" align="center">Demodulated signal of key code data<br></td><td align="center">No key is in ignition key cylinder<br></td><td align="center">Below 1 V<br></td></tr><tr><td align="center">Key is in ignition key cylinder<br></td><td align="center">Waveform 1<br></td></tr><tr><td rowspan="2" align="center">D31-5 (TXCT) - D31-7 (AGND)<br></td><td rowspan="2" align="center">W - R<br></td><td rowspan="2" align="center">Key code output signal<br></td><td align="center">No key is in ignition key cylinder<br></td><td align="center">Below 1 V<br></td></tr><tr><td align="center">Key is in ignition key cylinder<br></td><td align="center">Waveform 2<br></td></tr></table><font class="ptxt">If the result is not as specified, the amplifier may have a malfunction.</font><br></p></li><br clear="all" class="beforePng"><br clear="all" class="beforePng">
+<li><p><font class="ptxt">Inspect using an oscilloscope.</font><br><br>
+<ol class="s3"><br clear="all" class="beforePng"><br clear="all" class="beforePng"><table class="float"><tr><td><img src="../../img/b139208e01.png" name="B139208E01" alt="B139208E01" border="1" class="half"><br></td></tr></table>
+<li><p><font class="ptxt">Waveform 1</font><br><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="center" width="36%
+
+			"><col align=""></colgroup><colgroup align="center" width="64%
+
+			"><col align=""></colgroup><tr><td>Tester Connection<br></td><td>D31-4 (CODE) - D31-7 (AGND)<br></td></tr><tr><td>Tool Setting<br></td><td>2 V/DIV., 20 ms./DIV.<br></td></tr><tr><td>Condition<br></td><td>Key is in ignition key cylinder<br></td></tr></table></p></li><br clear="all" class="beforePng"><br clear="all" class="beforePng"><table class="float"><tr><td><img src="../../img/b139205e01.png" name="B139205E01" alt="B139205E01" border="1" class="half"><br></td></tr></table>
+<li><p><font class="ptxt">Waveform 2</font><br><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="center" width="36%
+
+			"><col align=""></colgroup><colgroup align="center" width="64%
+
+			"><col align=""></colgroup><tr><td>Tester Connection<br></td><td>D31-5 (TXCT) - D31-7 (AGND)<br></td></tr><tr><td>Tool Setting<br></td><td>2 V/DIV., 10 ms./DIV.<br></td></tr><tr><td>Condition<br></td><td>Key is in ignition key cylinder<br></td></tr></table></p></li></ol></p></li></ol><br clear="all"><a name="RM11T0E___00001JN0000012step"></a><table cellspacing="0" border="1" width="100%"><tr><td class="s1">CHECK TRANSPONDER KEY ECU</td></tr></table><font class="ptxt"></font>
+<ol class="s2"><br clear="all" class="beforePng"><br clear="all" class="beforePng">
+<li><p><font class="ptxt">Disconnect the D29 ECU connector and measure the resistance and voltage according to the value(s) in the table below.</font><br><div class="full"><br><img src="../../img/b088367e18.png" name="B088367E18" alt="B088367E18" border="1" class="full"></div><br clear="all"><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="93%"><colgroup align="" width="25%
+
+			"><col align=""></colgroup><colgroup align="" width="15%
+
+			"><col align=""></colgroup><colgroup align="" width="18%
+
+			"><col align=""></colgroup><colgroup align="" width="25%
+
+			"><col align=""></colgroup><colgroup align="" width="17%
+
+			"><col align=""></colgroup><tr><td align="center">Terminal No. (Symbol)<br></td><td align="center">Wiring Color<br></td><td align="center">Terminal Description<br></td><td align="center">Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td align="center">D29-16 (GND) - Body ground<br></td><td align="center">W-B - Body ground<br></td><td align="center">Ground<br></td><td align="center">Always<br></td><td align="center">Below 1 Ω<br></td></tr><tr><td align="center">D29-1 (+B) - D29-16 (GND)<br></td><td align="center">Y - W-B<br></td><td align="center">Battery<br></td><td align="center">Always<br></td><td align="center">11 to 14 V<br></td></tr><tr><td rowspan="2" align="center">D29-2 (IG) - D29-16 (GND)<br></td><td rowspan="2" align="center">V - W-B<br></td><td rowspan="2" align="center">Ignition switch signal<br></td><td align="center">Ignition switch off<br></td><td align="center">Below 1 V<br></td></tr><tr><td align="center">Ignition switch ON<br></td><td align="center">11 to 14 V<br></td></tr><tr><td rowspan="2" align="center">D29-3 (KSW) - D29-16 (GND)<br></td><td rowspan="2" align="center">SB - W-B*1<br>LG - W-B*2<br></td><td rowspan="2" align="center">Unlock warning switch signal<br></td><td align="center">No key is in ignition key cylinder<br></td><td align="center">10 kΩ or higher<br></td></tr><tr><td align="center">Key is in ignition key cylinder<br></td><td align="center">Below 1 Ω<br></td></tr></table><ol style="list-style-type: none"><li class="itm">*1: for LHD<br></li><li class="itm">*2: for RHD<br></li></ol><font class="ptxt">If the result is not as specified, there may be a malfunction on the wire harness side.</font><br></p></li>
+<li><p><font class="ptxt">Reconnect the D29 ECU connector and measure the resistance and voltage according to the value(s) in the table below.</font><br><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="93%"><colgroup align="" width="25%
+
+			"><col align=""></colgroup><colgroup align="" width="15%
+
+			"><col align=""></colgroup><colgroup align="" width="18%
+
+			"><col align=""></colgroup><colgroup align="" width="25%
+
+			"><col align=""></colgroup><colgroup align="" width="17%
+
+			"><col align=""></colgroup><tr><td align="center">Terminal No. (Symbol)<br></td><td align="center">Wiring Color<br></td><td align="center">Terminal Description<br></td><td align="center">Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td align="center">D29-5 (AGND) - Body ground<br></td><td align="center">R - Body ground<br></td><td align="center">Ground<br></td><td align="center">Always<br></td><td align="center">Below 1 Ω<br></td></tr><tr><td rowspan="2" align="center">D29-3 (KSW) - D29-16 (GND)<br></td><td rowspan="2" align="center">SB - W-B*1<br>LG - W-B*2<br></td><td rowspan="2" align="center">Unlock warning switch signal<br></td><td align="center">No key is in ignition key cylinder<br></td><td align="center">11 to 14 V<br></td></tr><tr><td align="center">Key is in ignition key cylinder<br></td><td align="center">Below 1 V<br></td></tr><tr><td rowspan="2" align="center">D29-14 (VC5) - D29-5 (AGND)<br></td><td rowspan="2" align="center">Y - R<br></td><td rowspan="2" align="center">Power source<br></td><td align="center">No key is in ignition key cylinder<br></td><td align="center">Below 1 V<br></td></tr><tr><td align="center">Key is in ignition key cylinder<br></td><td align="center">4.6 to 5.4 V<br></td></tr><tr><td rowspan="2" align="center">D29-4 (TXCT) - D29-5 (AGND)<br></td><td rowspan="2" align="center">W - R<br></td><td rowspan="2" align="center">Transponder key amplifier communication signal<br></td><td align="center">No key is in ignition key cylinder<br></td><td align="center">Below 1 V<br></td></tr><tr><td align="center">Key is in ignition key cylinder<br></td><td align="center">Waveform 1<br></td></tr><tr><td rowspan="2" align="center">D29-15 (CODE) - D29-5 (AGND)<br></td><td rowspan="2" align="center">L - R<br></td><td rowspan="2" align="center">Transponder key amplifier communication signal<br></td><td align="center">No key is in ignition key cylinder<br></td><td align="center">Below 1 V<br></td></tr><tr><td align="center">Key is in ignition key cylinder<br></td><td align="center">Waveform 2<br></td></tr><tr><td rowspan="2" align="center">D29-13 (EFIO) - D29-16 (GND)<br></td><td rowspan="2" align="center">BR - W-B*1<br>LG - W-B*2<br></td><td rowspan="2" align="center">ECM output signal<br></td><td align="center">Ignition switch off<br></td><td align="center">Below 1 V<br></td></tr><tr><td align="center">Ignition switch ON<br></td><td align="center">Waveform 3<br></td></tr><tr><td rowspan="2" align="center">D29-12 (EFII) - D29-16 (GND)<br></td><td rowspan="2" align="center">GR - W-B*1<br>LG - W-B*2<br></td><td rowspan="2" align="center">ECM input signal<br></td><td align="center">Ignition switch off<br></td><td align="center">Below 1 V<br></td></tr><tr><td align="center">Ignition switch ON<br></td><td align="center">Waveform 4<br></td></tr><tr><td rowspan="2" align="center">D29-9 (D) - D29-16 (GND)<br></td><td rowspan="2" align="center">R - W-B*1<br>LG - W-B*2<br></td><td rowspan="2" align="center">Diagnostic tester communication<br></td><td align="center">Without communication<br></td><td align="center">Below 1 V<br></td></tr><tr><td align="center">During communication<br></td><td align="center">Pulse generation<br></td></tr><tr><td rowspan="2" align="center">D29-7 (CTY) - D29-16 (GND)<br></td><td rowspan="2" align="center">LG - W-B<br></td><td rowspan="2" align="center">Door courtesy signal<br></td><td align="center">Switch pushed<br></td><td align="center">11 to 14 V<br></td></tr><tr><td align="center">Switch free<br></td><td align="center">Below 1 V<br></td></tr></table><ol style="list-style-type: none"><li class="itm">*1: for LHD<br></li><li class="itm">*2: for RHD<br></li></ol><font class="ptxt">If the result is not as specified, the ECU may have a malfunction.</font><br></p></li><br clear="all" class="beforePng"><br clear="all" class="beforePng">
+<li><p><font class="ptxt">Inspect using an oscilloscope.</font><br><br>
+<ol class="s3"><br clear="all" class="beforePng"><br clear="all" class="beforePng"><table class="float"><tr><td><img src="../../img/b139205e01.png" name="B139205E01" alt="B139205E01" border="1" class="half"><br></td></tr></table>
+<li><p><font class="ptxt">Waveform 1</font><br><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="center" width="36%
+
+			"><col align=""></colgroup><colgroup align="center" width="64%
+
+			"><col align=""></colgroup><tr><td>Tester Connection<br></td><td>D29-4 (TXCT) - D29-5 (AGND)<br></td></tr><tr><td>Tool Setting<br></td><td>2 V/DIV., 10 ms./DIV.<br></td></tr><tr><td>Condition<br></td><td>Key is in ignition key cylinder<br></td></tr></table></p></li><br clear="all" class="beforePng"><br clear="all" class="beforePng"><table class="float"><tr><td><img src="../../img/b139208e01.png" name="B139208E01" alt="B139208E01" border="1" class="half"><br></td></tr></table>
+<li><p><font class="ptxt">Waveform 2</font><br><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="center" width="36%
+
+			"><col align=""></colgroup><colgroup align="center" width="64%
+
+			"><col align=""></colgroup><tr><td>Tester Connection<br></td><td>D29-15 (CODE) - D29-5 (AGND)<br></td></tr><tr><td>Tool Setting<br></td><td>2 V/DIV., 20 ms./DIV.<br></td></tr><tr><td>Condition<br></td><td>Key is in ignition key cylinder<br></td></tr></table></p></li><br clear="all" class="beforePng"><br clear="all" class="beforePng"><table class="float"><tr><td><img src="../../img/b139206e01.png" name="B139206E01" alt="B139206E01" border="1" class="half"><br></td></tr></table>
+<li><p><font class="ptxt">Waveform 3</font><br><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="center" width="36%
+
+			"><col align=""></colgroup><colgroup align="center" width="64%
+
+			"><col align=""></colgroup><tr><td>Tester Connection<br></td><td>D29-13 (EFIO) - D29-16 (GND)<br></td></tr><tr><td>Tool Setting<br></td><td>2 V/DIV., 1 s./DIV.<br></td></tr><tr><td>Condition<br></td><td>Ignition switch ON<br></td></tr></table></p></li><br clear="all" class="beforePng"><br clear="all" class="beforePng"><table class="float"><tr><td><img src="../../img/b164432e01.png" name="B164432E01" alt="B164432E01" border="1" class="half"><br></td></tr></table>
+<li><p><font class="ptxt">Waveform 4</font><br><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="center" width="35%
+
+			"><col align=""></colgroup><colgroup align="center" width="65%
+
+			"><col align=""></colgroup><tr><td>Tester Connection<br></td><td>D29-12 (EFII) - D29-16 (GND)<br></td></tr><tr><td>Tool Setting<br></td><td>2 V/DIV., 1 s./DIV.<br></td></tr><tr><td>Condition<br></td><td>Ignition switch ON<br></td></tr></table></p></li></ol></p></li></ol><br clear="all"><a name="RM11T0E___00001JN0000013step"></a><table cellspacing="0" border="1" width="100%"><tr><td class="s1">CHECK ECM (for 1KR-FE and 1NR-FE)</td></tr></table><font class="ptxt"></font>
+<ol class="s2"><br clear="all" class="beforePng"><br clear="all" class="beforePng">
+<li><p><font class="ptxt">The values listed under "Specified Condition" are reference values. Because waterproof connectors are used for ECM, inspections can not be performed with the connectors connected.</font><br><div class="full"><br><img src="../../img/a199322e01.png" name="A199322E01" alt="A199322E01" border="1" class="full"></div><br clear="all"><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="93%"><colgroup align="" width="25%
+
+			"><col align=""></colgroup><colgroup align="" width="15%
+
+			"><col align=""></colgroup><colgroup align="" width="18%
+
+			"><col align=""></colgroup><colgroup align="" width="25%
+
+			"><col align=""></colgroup><colgroup align="" width="17%
+
+			"><col align=""></colgroup><tr><td align="center">Terminal No. (Symbol)<br></td><td align="center">Wiring Color<br></td><td align="center">Terminal Description<br></td><td align="center">Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td align="center">B8-105 (E1) - Body ground<br></td><td align="center">BR - Body ground<br></td><td align="center">Ground<br></td><td align="center">Always<br></td><td align="center">Below 1 Ω<br></td></tr><tr><td rowspan="2" align="center">A18-11 (IMI) - B8-105 (E1)<br></td><td rowspan="2" align="center">G-B - BR<br></td><td rowspan="2" align="center">Transponder key ECU input signal<br></td><td align="center">Ignition switch off<br></td><td align="center">Below 1 V<br></td></tr><tr><td align="center">Ignition switch ON<br></td><td align="center">Waveform 1<br></td></tr><tr><td rowspan="2" align="center">A18-10 (IMO) - B8-105 (E1)<br></td><td rowspan="2" align="center">W-L - BR<br></td><td rowspan="2" align="center">Transponder key ECU output signal<br></td><td align="center">Ignition switch off<br></td><td align="center">Below 1 V<br></td></tr><tr><td align="center">Ignition switch ON<br></td><td align="center">Waveform 2<br></td></tr></table></p></li><br clear="all" class="beforePng"><br clear="all" class="beforePng"><table class="float"><tr><td><img src="../../img/b139206e01.png" name="B139206E01" alt="B139206E01" border="1" class="half"><br></td></tr></table>
+<li><p><font class="ptxt">Inspect using an oscilloscope.</font><br><br>
+<ol class="s3">
+<li><p><font class="ptxt">Waveform 1</font><br><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="center" width="28%
+
+			"><col align=""></colgroup><colgroup align="center" width="30%
+
+			"><col align=""></colgroup><colgroup align="center" width="42%
+
+			"><col align=""></colgroup><tr><td>Tester Connection<br></td><td colspan="2" width="72%
+
+			">A18-11 (IMI) - B8-105 (E1)<br></td></tr><tr><td>Tool Setting<br></td><td colspan="2" width="72%
+
+			">2 V/DIV., 1 s./DIV.<br></td></tr><tr><td>Condition<br></td><td colspan="2" width="72%
+
+			">Ignition switch ON<br></td></tr></table></p></li><br clear="all" class="beforePng"><br clear="all" class="beforePng"><table class="float"><tr><td><img src="../../img/b164432e01.png" name="B164432E01" alt="B164432E01" border="1" class="half"><br></td></tr></table>
+<li><p><font class="ptxt">Waveform 2</font><br><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="center" width="28%
+
+			"><col align=""></colgroup><colgroup align="center" width="30%
+
+			"><col align=""></colgroup><colgroup align="center" width="42%
+
+			"><col align=""></colgroup><tr><td>Tester Connection<br></td><td colspan="2" width="72%
+
+			">A18-10 (IMO) - B8-105 (E1)<br></td></tr><tr><td>Tool Setting<br></td><td colspan="2" width="72%
+
+			">2 V/DIV., 1 s./DIV.<br></td></tr><tr><td>Condition<br></td><td colspan="2" width="72%
+
+			">Ignition switch ON<br></td></tr></table></p></li></ol></p></li></ol><br clear="all"><a name="RM11T0E___00001JN0000014step"></a><table cellspacing="0" border="1" width="100%"><tr><td class="s1">CHECK ECM (for 1ND-TV)</td></tr></table><font class="ptxt"></font>
+<ol class="s2"><br clear="all" class="beforePng"><br clear="all" class="beforePng">
+<li><p><font class="ptxt">The values listed under "Specified Condition" are reference values. Because waterproof connectors are used for ECM, inspections can not be performed with the connectors connected.</font><br><div class="full"><br><img src="../../img/a157743e03.png" name="A157743E03" alt="A157743E03" border="1" class="full"></div><br clear="all"><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="93%"><colgroup align="" width="25%
+
+			"><col align=""></colgroup><colgroup align="" width="15%
+
+			"><col align=""></colgroup><colgroup align="" width="18%
+
+			"><col align=""></colgroup><colgroup align="" width="25%
+
+			"><col align=""></colgroup><colgroup align="" width="17%
+
+			"><col align=""></colgroup><tr><td align="center">Terminal No. (Symbol)<br></td><td align="center">Wiring Color<br></td><td align="center">Terminal Description<br></td><td align="center">Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td align="center">A19-2 (E1) - Body ground<br></td><td align="center">W-B - Body ground<br></td><td align="center">Ground<br></td><td align="center">Always<br></td><td align="center">Below 1 Ω<br></td></tr><tr><td rowspan="2" align="center">A19-77 (IMI) - A19-2 (E1)<br></td><td rowspan="2" align="center">G-B - W-B<br></td><td rowspan="2" align="center">Transponder key ECU input signal<br></td><td align="center">Ignition switch off<br></td><td align="center">Below 1 V<br></td></tr><tr><td align="center">Ignition switch ON<br></td><td align="center">Waveform 1<br></td></tr><tr><td rowspan="2" align="center">A19-78 (IMO) - A19-2 (E1)<br></td><td rowspan="2" align="center">W-L - W-B<br></td><td rowspan="2" align="center">Transponder key ECU output signal<br></td><td align="center">Ignition switch off<br></td><td align="center">Below 1 V<br></td></tr><tr><td align="center">Ignition switch ON<br></td><td align="center">Waveform 2<br></td></tr></table></p></li><br clear="all" class="beforePng"><br clear="all" class="beforePng">
+<li><p><font class="ptxt">Inspect using an oscilloscope.</font><br><br>
+<ol class="s3"><br clear="all" class="beforePng"><br clear="all" class="beforePng"><table class="float"><tr><td><img src="../../img/b139206e01.png" name="B139206E01" alt="B139206E01" border="1" class="half"><br></td></tr></table>
+<li><p><font class="ptxt">Waveform 1</font><br><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="center" width="28%
+
+			"><col align=""></colgroup><colgroup align="center" width="30%
+
+			"><col align=""></colgroup><colgroup align="center" width="42%
+
+			"><col align=""></colgroup><tr><td>Tester Connection<br></td><td colspan="2" width="72%
+
+			">A19-77 (IMI) - A19-2 (E1)<br></td></tr><tr><td>Tool Setting<br></td><td colspan="2" width="72%
+
+			">2 V/DIV., 1 s./DIV.<br></td></tr><tr><td>Condition<br></td><td colspan="2" width="72%
+
+			">Ignition switch ON<br></td></tr></table></p></li><br clear="all" class="beforePng"><br clear="all" class="beforePng"><table class="float"><tr><td><img src="../../img/b164432e01.png" name="B164432E01" alt="B164432E01" border="1" class="half"><br></td></tr></table>
+<li><p><font class="ptxt">Waveform 2</font><br><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="center" width="28%
+
+			"><col align=""></colgroup><colgroup align="center" width="30%
+
+			"><col align=""></colgroup><colgroup align="center" width="42%
+
+			"><col align=""></colgroup><tr><td>Tester Connection<br></td><td colspan="2" width="72%
+
+			">A19-78 (IMO) - A19-2 (E1)<br></td></tr><tr><td>Tool Setting<br></td><td colspan="2" width="72%
+
+			">2 V/DIV., 1 s./DIV.<br></td></tr><tr><td>Condition<br></td><td colspan="2" width="72%
+
+			">Ignition switch ON<br></td></tr></table></p></li></ol></p></li></ol><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br></body></html>

@@ -1,0 +1,93 @@
+<html>
+  <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>Toyota TechDoc</title>
+  <link href ="../../css/contents.css" rel="stylesheet" type="text/css"></link>
+  <link href ="../../css/contents_p.css" rel="stylesheet" type="text/css" media="print"></link>
+  <script src="../../js/jaspa.js"></script>
+  </head>
+		<body onload="seePageAnchor()"><a name="RM0000011M301TX"></a><table width="100%" cellpadding="0"><tr><td width="93%"><h3>LIGHTING SYSTEM &gt; Light Control Switch Circuit</h3></td><td style="display:none; vertical-align:top;" id="print_button" align="right"><a onClick="window.print();" href="#" class="printIcon"><img border="0" src="../../../../image/print.png"></a></td></tr></table><p><h2>for Preparation <a href="#" onclick="openSeePage('ppr','RM0000011M301TX');return false;">Click here</a></h2></p><br clear="all"><a name="RM0000011M301TX_01"></a><h2>DESCRIPTION</h2><ol style="list-style-type: disc"><li class="itm">This circuit is only for vehicles with the daytime running light system or with automatic light control system.<br><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><ol style="list-style-type: disc"><li class="atten4">For vehicles with the daytime running light system or with automatic light control system, the main body ECU receives switch signals to control the exterior lights (headlights, taillights, front fog light and rear fog light).<br></li><li class="atten4">For vehicles without the daytime running light system and without automatic light control system, the exterior lights (headlights, taillights, front fog lights, and rear fog light) are not controlled by the main body ECU. Perform troubleshooting according to the Problem Symptoms Table (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000003VC2000X');return false;">Click here</a>).<br></li></ol></p></li><li class="itm">The main body ECU receives the following signals:<br></li><ol style="list-style-type: disc"><li class="itm">Light control switch TAIL, HEAD, or AUTO signal<br></li><li class="itm">Dimmer switch HIGH or HIGH FLASH (PASS) signal<br></li><li class="itm">Front fog light switch signal<br></li><li class="itm">Rear fog light switch signal<br><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><dl class="reference"><dd class="reference">When performing troubleshooting, inspect the switch that is related to the malfunction. For example, if both right and left low beam headlights do not illuminate, read the light control switch HEAD signal value only in the data list. If the value is normal, perform the headlight relay active test.</dd></dl></p></li></ol></ol><br clear="all"><a name="RM0000011M301TX_02"></a><h2>WIRING DIAGRAM</h2><div class="full"><br><img src="../../img/e177342e01.png" name="E177342E01" alt="E177342E01" border="1" class="full"></div><br clear="all"><br clear="all"><a name="RM0000011M301TX_03"></a><h2>INSPECTION PROCEDURE</h2><a name="RM0000011M301TX_04_0001"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">1.READ VALUE USING INTELLIGENT TESTER</td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Connect the intelligent tester to the DLC3.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Turn the ignition switch to ON.</font><br></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Turn the tester on.</font><br></p></li></ol>
+<ol class="s2">
+<li value="4"><p><font class="ptxt">Enter the following menus: Body / Main Body / Data List.</font><br></p></li></ol>
+<ol class="s2">
+<li value="5"><p><font class="ptxt">According to the display on the tester, read the Data List.</font><br><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="94.6%"><caption class="tbl-title"><span>Main Body&nbsp;
+					</span></caption><colgroup align="" width="25%
+
+			"><col align=""></colgroup><colgroup align="" width="25%
+
+			"><col align=""></colgroup><colgroup align="" width="25%
+
+			"><col align=""></colgroup><colgroup align="" width="25%
+
+			"><col align=""></colgroup><tr><td align="center">Tester Display<br></td><td align="center">Measurement Item/Range<br></td><td align="center">Normal Condition<br></td><td align="center">Diagnostic Note<br></td></tr><tr><td align="center">Dimmer SW<br></td><td align="center">Dimmer switch HIGH signal<br>ON or OFF<br></td><td>ON: Dimmer switch in HIGH or HIGH FLASH<br>OFF: Dimmer switch in LOW<br></td><td align="center">-<br></td></tr><tr><td align="center">Passing Light SW<br></td><td align="center">Dimmer switch HIGH FLASH signal<br>ON or OFF<br></td><td>ON: Dimmer switch in HIGH FLASH<br>OFF: Dimmer switch not in HIGH FLASH<br></td><td align="center">-<br></td></tr><tr><td align="center">Rear Fog Light SW<br></td><td align="center">Rear fog light switch signal<br>ON or OFF<br></td><td>ON: Rear fog light switch ON<br>OFF: Rear fog light switch OFF<br></td><td align="center">-<br></td></tr><tr><td align="center">Front Fog Light SW<br></td><td align="center">Front fog light switch signal<br>ON or OFF<br></td><td>ON: Front fog light switch ON<br>OFF: Front fog light switch OFF<br></td><td align="center">-<br></td></tr><tr><td align="center">Auto Light SW<br></td><td align="center">Light control switch AUTO signal<br>ON or OFF<br></td><td>ON: Light control switch in AUTO<br>OFF: Light control switch not in AUTO<br></td><td align="center">-<br></td></tr><tr><td align="center">Head Light SW (Head)<br></td><td align="center">Light control switch HEAD signal<br>ON or OFF<br></td><td>ON: Light control switch in HEAD<br>OFF: Light control switch not in HEAD<br></td><td align="center">-<br></td></tr><tr><td align="center">Head Light SW (Tail)<br></td><td align="center">Light control switch TAIL signal<br>ON or OFF<br></td><td>ON: Light control switch in TAIL or HEAD<br>OFF: Light control switch in neither TAIL nor HEAD<br></td><td align="center">-<br></td></tr></table><p><dl class="spec"><dt class="spec">OK:</dt><dd class="spec">Normal conditions listed above are displayed.<br></dd></dl></p></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-next" style="border-right-width: 0px;">NG</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/next_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1"><a href="#RM0000011M301TX_04_0002">Go to step 2</a></td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-fin" style="border-bottom-width: 0px;">OK</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/fin_down.png"></td><td width="80%"><br></td></tr><tr><td colspan="2"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">PROCEED TO NEXT SUSPECTED AREA SHOWN IN PROBLEM SYMPTOMS TABLE (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000003VC2000X');return false;">Click here</a>)
+&nbsp;
+										</td></tr></table></td></tr></table><br><a name="RM0000011M301TX_04_0002"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">2.INSPECT HEADLIGHT DIMMER SWITCH ASSEMBLY</td></tr></table>
+<ol class="s2"><br clear="all" class="beforePng"><br clear="all" class="beforePng"><table class="float"><tr><td><img src="../../img/e174463e01.png" name="E174463E01" alt="E174463E01" border="1" class="half"><br></td></tr></table>
+<li value="1"><p><font class="ptxt">Remove the headlight dimmer switch assembly.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Measure the resistance according to the value(s) in the table below.</font><br><br clear="all"><p><dl class="spec"><dt class="spec">Standard Resistance:</dt><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><caption class="tbl-title"><span>Light Control Switch&nbsp;
+					</span></caption><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><tr><td>Tester Connection<br></td><td>Switch Condition<br></td><td>Specified Condition<br></td></tr><tr><td>18 (T) - 12 (E)<br>18 (T) - 19 (A)<br>19 (A) - 20 (H)<br></td><td>OFF<br></td><td>10 kΩ or higher<br></td></tr><tr><td>18 (T) - 12 (E)<br></td><td>TAIL<br></td><td>Below 1 Ω<br></td></tr><tr><td>18 (T) - 12 (E)<br></td><td rowspan="2">HEAD<br></td><td>Below 1 Ω<br></td></tr><tr><td>18 (T) - 20 (H)<br></td><td>Below 1 Ω<br></td></tr><tr><td>19 (A) - 12 (E)<br></td><td>AUTO<br></td><td>Below 1 Ω<br></td></tr></table></dd><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><caption class="tbl-title"><span>Dimmer Switch&nbsp;
+					</span></caption><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><tr><td>Tester Connection<br></td><td>Switch Condition<br></td><td>Specified Condition<br></td></tr><tr><td>17 (HF) - 12 (E)<br></td><td rowspan="2">HIGH FLASH<br></td><td>Below 1 Ω<br></td></tr><tr><td>11 (HU) - 12 (E)<br></td><td>Below 1 Ω<br></td></tr><tr><td>11 (HU) - 12 (E)<br></td><td>HIGH<br></td><td>Below 1 Ω<br></td></tr></table></dd><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><caption class="tbl-title"><span>Front Fog Light Switch&nbsp;
+					</span></caption><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><tr><td>Tester Connection<br></td><td>Switch Condition<br></td><td>Specified Condition<br></td></tr><tr><td>3 (LFG) - 4 (BFG)<br></td><td>OFF<br></td><td>10 kΩ or higher<br></td></tr><tr><td>3 (LFG) - 4 (BFG)<br></td><td>ON<br></td><td>Below 1 Ω<br></td></tr></table></dd><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><caption class="tbl-title"><span>Rear Fog Light Switch&nbsp;
+					</span></caption><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><tr><td>Tester Connection<br></td><td>Switch Condition<br></td><td>Specified Condition<br></td></tr><tr><td>2 (B) - 3 (LFG)<br></td><td>OFF<br></td><td>10 kΩ or higher<br></td></tr><tr><td>2 (B) - 3 (LFG)<br></td><td>ON<br></td><td>Below 1 Ω<br></td></tr></table></dd></dl></p></p></li></ol><table border="1" cellspacing="0" cellpadding="2" width="48%"><caption class="tbl-title"><span>Text in Illustration&nbsp;
+					</span></caption><colgroup align="" width="20%
+
+			"><col align="right"></colgroup><colgroup align="" width="80%
+
+			"><col align=""></colgroup><tr><td align="center">*1<br></td><td>Component without harness connected<br>(Headlight Dimmer Switch Assembly)<br></td></tr></table>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Reinstall the headlight dimmer switch assembly.</font><br></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">NG</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">REPLACE HEADLIGHT DIMMER SWITCH ASSEMBLY (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000001DKH00UX');return false;">Click here</a>)
+</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">OK</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM0000011M301TX_04_0010"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">3.CHECK HARNESS AND CONNECTOR (HEADLIGHT DIMMER SWITCH - MAIN BODY ECU AND BODY GROUND)</td></tr></table>
+<ol class="s2"><br clear="all" class="beforePng"><br clear="all" class="beforePng"><table class="float"><tr><td><img src="../../img/e174464e01.png" name="E174464E01" alt="E174464E01" border="1" class="half"><br></td></tr></table>
+<li value="1"><p><font class="ptxt">Disconnect the D24 headlight dimmer switch assembly connector.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Disconnect the D42 main body ECU connectors.</font><br></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Measure the resistance according to the value(s) in the table below.</font><br><p><dl class="spec"><dt class="spec">Standard Resistance:</dt><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><tr><td>Tester Connection<br></td><td>Condition<br></td><td>Specified Condition<br></td></tr><tr><td>D24-2 (B) - D42-1 (RFOG)<br></td><td>Always<br></td><td>Below 1 Ω<br></td></tr><tr><td>D24-2 (B) - Body ground<br></td><td>Always<br></td><td>10 kΩ or higher<br></td></tr><tr><td>D24-4 (BFG) - D42-27 (FFOG)<br></td><td>Always<br></td><td>Below 1 Ω<br></td></tr><tr><td>D24-4 (BFG) - Body ground<br></td><td>Always<br></td><td>10 kΩ or higher<br></td></tr><tr><td>D24-11 (HU) - D42-5 (HU)<br></td><td>Always<br></td><td>Below 1 Ω<br></td></tr><tr><td>D24-11 (HU) - Body ground<br></td><td>Always<br></td><td>10 kΩ or higher<br></td></tr><tr><td>D24-17 (HF) - D42-8 (HF)<br></td><td>Always<br></td><td>Below 1 Ω<br></td></tr><tr><td>D24-17 (HF) - Body ground<br></td><td>Always<br></td><td>10 kΩ or higher<br></td></tr><tr><td>D24-18 (T) - D42-30 (TAIL)<br></td><td>Always<br></td><td>Below 1 Ω<br></td></tr><tr><td>D24-18 (T) - Body ground<br></td><td>Always<br></td><td>10 kΩ or higher<br></td></tr><tr><td>D24-19 (A) - D42-28 (A)<br></td><td>Always<br></td><td>Below 1 Ω<br></td></tr><tr><td>D24-19 (A) - Body ground<br></td><td>Always<br></td><td>10 kΩ or higher<br></td></tr><tr><td>D24-20 (H) - D42-29 (HEAD)<br></td><td>Always<br></td><td>Below 1 Ω<br></td></tr><tr><td>D24-20 (H) - Body ground<br></td><td>Always<br></td><td>10 kΩ or higher<br></td></tr><tr><td>D24-3 (LFG) - Body ground<br></td><td>Always<br></td><td>Below 1 Ω<br></td></tr><tr><td>D24-12 (E) - Body ground<br></td><td>Always<br></td><td>Below 1 Ω<br></td></tr></table></dd></dl></p></p></li></ol><table border="1" cellspacing="0" cellpadding="2" width="48%"><caption class="tbl-title"><span>Text in Illustration&nbsp;
+					</span></caption><colgroup align="" width="20%
+
+			"><col align="right"></colgroup><colgroup align="" width="80%
+
+			"><col align=""></colgroup><tr><td align="center">*1<br></td><td>Front view of wire harness connector<br>(to Headlight Dimmer Switch Assembly)<br></td></tr><tr><td align="center">*2<br></td><td>Front view of wire harness connector<br>(to Main Body ECU)<br></td></tr></table>
+<ol class="s2">
+<li value="4"><p><font class="ptxt">Reconnect the headlight dimmer switch assembly connector.</font><br></p></li></ol>
+<ol class="s2">
+<li value="5"><p><font class="ptxt">Reconnect the main body ECU connectors.</font><br></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">NG</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">REPAIR OR REPLACE HARNESS OR CONNECTOR</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-fin" style="border-bottom-width: 0px;">OK</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/fin_down.png"></td><td width="80%"><br></td></tr><tr><td colspan="2"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">REPLACE MAIN BODY ECU (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000003TOE000X');return false;">Click here</a>)
+&nbsp;
+										</td></tr></table></td></tr></table><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br></body></html>

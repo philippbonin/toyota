@@ -1,0 +1,79 @@
+<html>
+  <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>Toyota TechDoc</title>
+  <link href ="../../css/contents.css" rel="stylesheet" type="text/css"></link>
+  <link href ="../../css/contents_p.css" rel="stylesheet" type="text/css" media="print"></link>
+  <script src="../../js/jaspa.js"></script>
+  </head>
+		<body onload="seePageAnchor()"><a name="RM000000XI503TX"></a><table width="100%" cellspacing="0"><tr><td width="93%"><h1>ENTRY AND START SYSTEM (for Start Function) &gt; DATA LIST / ACTIVE TEST</h1></td><td style="display:none; vertical-align:top;" id="print_button" align="right"><a onClick="window.print();" href="#" class="printIcon"><img border="0" src="../../../../image/print.png"></a></td></tr></table><p><h2>for Preparation <a href="#" onclick="openSeePage('ppr','RM000000XI503TX');return false;"> Click here</a></h2></p><br clear="all" class="beforePng"><a name="RM000000XI503TX_z0"></a><br clear="all"><a name="RM11T0E___000014P0000011step"></a><table cellspacing="0" border="1" width="100%"><tr><td class="s1">READ DATA LIST</td></tr></table><font class="ptxt"></font><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><dl class="reference"><dd class="reference">Using the intelligent tester to read the Data List allows the values or states of switches, sensors, actuators and other items to be read without removing any parts. This non-intrusive inspection can be very useful because intermittent conditions or signals may be discovered before parts or wiring is disturbed. Reading the Data List information early in troubleshooting is one way to save diagnostic time.</dd></dl></p><p><dl class="caution"><dt class="cautionTitle">NOTICE:</dt><dt class="cautionTitle"></dt></dl><dl class="caution"><dd class="caution">In the table below, the values listed under "Normal Condition" are reference values. Do not depend solely on these reference values when deciding whether a part is faulty or not.</dd></dl></p>
+<ol class="s2">
+<li><p><font class="ptxt">Connect the intelligent tester to the DLC3.</font><br></p></li>
+<li><p><font class="ptxt">Turn the engine switch on (IG).</font><br></p></li>
+<li><p><font class="ptxt">Turn the intelligent tester on.</font><br></p></li>
+<li><p><font class="ptxt">Enter the following menus: Body / Power Source Control / Data List.</font><br></p></li>
+<li><p><font class="ptxt">Read the Data List according to the display on the intelligent tester.</font><br><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="93%"><caption class="tbl-title"><span>Power Source Control&nbsp;
+					</span></caption><colgroup align="left" width="25%
+
+			"><col align=""></colgroup><colgroup align="left" width="25%
+
+			"><col align=""></colgroup><colgroup align="left" width="25%
+
+			"><col align=""></colgroup><colgroup align="left" width="25%
+
+			"><col align=""></colgroup><tr><td align="center">Tester Display<br></td><td align="center">Measurement Item/Range<br></td><td align="center">Normal Condition<br></td><td align="center">Diagnostic Note<br></td></tr><tr><td>Shift P Signal<br></td><td>Shift P position signal / ON or OFF<br></td><td>ON: Shift lever not in P<br>OFF: Shift lever not in P<br></td><td align="center">for CVT<br></td></tr><tr><td>Steering Unlock Switch<br></td><td>Steering lock condition / ON or OFF<br></td><td>ON: Steering unlocked<br>OFF: Steering locked<br></td><td align="center">-<br></td></tr><tr><td>Stop Light Switch1<br></td><td>Stop light switch 1 / ON or OFF<br></td><td>ON: Brake pedal depressed<br>OFF: Brake pedal released<br></td><td align="center">-<br></td></tr><tr><td>Start Switch1<br></td><td>Start switch 1 / ON or OFF<br></td><td>ON: Engine switch pushed<br>OFF: Engine switch not pushed<br></td><td align="center">-<br></td></tr><tr><td>Start Switch2<br></td><td>Start switch 2 / ON or OFF<br></td><td>ON: Engine switch pushed<br>OFF: Engine switch not pushed<br></td><td align="center">-<br></td></tr><tr><td>Neutral SW<br></td><td>Park/neutral position switch assembly / ON or OFF<br></td><td>ON: Shift lever in P or N<br>OFF: Shift lever in neither P nor N<br></td><td align="center">for CVT<br></td></tr><tr><td>Clutch SW<br></td><td>Clutch switch / ON or OFF<br></td><td>ON: Clutch pedal depressed<br>OFF: Clutch pedal released<br></td><td align="center">for M/T<br></td></tr><tr><td>Latch Circuit<br></td><td>Latch circuit / ON or OFF<br></td><td>ON: Engine switch on (IG) or engine running<br>OFF: Engine switch off, on (ACC)<br></td><td align="center">-<br></td></tr><tr><td>IG1 Relay Monitor (Outside)<br></td><td>IG1 outer relay monitor / ON or OFF<br></td><td>ON: Engine switch on (IG)<br>OFF: Engine switch off<br></td><td align="center">-<br></td></tr><tr><td>IG1 Relay Monitor (Inside)<br></td><td>IG1 inner relay monitor / ON or OFF<br></td><td>ON: Engine switch on (IG)<br>OFF: Engine switch off<br></td><td align="center">-<br></td></tr><tr><td>IG2 Relay Monitor (Outside)<br></td><td>IG2 outer relay monitor / ON or OFF<br></td><td>ON: Engine switch on (IG)<br>OFF: Engine switch off<br></td><td align="center">-<br></td></tr><tr><td>IG2 Relay Monitor (Inside)<br></td><td>IG2 inner relay monitor / ON or OFF<br></td><td>ON: Engine switch on (IG)<br>OFF: Engine switch off<br></td><td align="center">-<br></td></tr><tr><td>Starter Request Signal<br></td><td>Starter request signal monitor / ON or OFF<br></td><td>ON: ST relay on<br>OFF: ST relay off<br></td><td align="center">Engine switch pressed and held with shift lever in P or N<br></td></tr><tr><td>ACC Relay Monitor<br></td><td>ACC relay monitor / ON or OFF<br></td><td>ON: Engine switch on (ACC)<br>OFF: Engine switch off<br></td><td align="center">-<br></td></tr><tr><td>Engine Condition<br></td><td>Engine condition / Stop or Run<br></td><td>Stop: Engine stopped<br>Run: Engine running<br></td><td align="center">-<br></td></tr><tr><td>Vehicle Speed Signal<br></td><td>Vehicle speed signal / Stop or Run<br></td><td>Stop: Vehicle stopped<br>Run: Vehicle running<br></td><td align="center">-<br></td></tr><tr><td>Power Supply Condition<br></td><td>Power supply condition / All, ACC ON, IG1 IG2, ST ON<br></td><td>All: All relays off<br>ACC ON: ACC relay on<br>IG1: IG1 relay on<br>IG2: IG2 relay on<br>ST ON: ST request signal on<br></td><td align="center">-<br></td></tr><tr><td>Powertrain Type<br></td><td>Powertrain type / Cnv-MT or Cnv-AT<br></td><td>Cnv-MT: Conventional MT<br>Cnv-AT: Conventional AT<br></td><td align="center">-<br></td></tr><tr><td>IG1 Circuit<br></td><td>IG1 circuit / OK or NG<br></td><td>OK: Circuit normal<br>NG: Circuit abnormal<br></td><td align="center">-<br></td></tr><tr><td>IG2 Circuit<br></td><td>IG2 circuit / OK or NG<br></td><td>OK: Circuit normal<br>NG: Circuit abnormal<br></td><td align="center">-<br></td></tr><tr><td>Starter Signal Mismatch<br></td><td>Starter signal mismatch / YES or NO<br></td><td>YES: Starter signal abnormal<br>NO: Starter signal normal<br></td><td align="center">-<br></td></tr><tr><td>Park Signal Mismatch<br></td><td>Park signal mismatch / YES or NO<br></td><td>YES: Park signal abnormal<br>NO: Park signal normal<br></td><td align="center">for CVT<br></td></tr><tr><td>Steering Lock/Unlock Waiting Timed Out<br></td><td>Steering lock/unlock waiting timed out / YES or NO<br></td><td>YES: Steering lock/unlock abnormal<br>NO: Steering lock/unlock normal<br></td><td align="center">-<br></td></tr><tr><td>Key Certification Waiting Timed Out<br></td><td>Key certification waiting timed out / YES or NO<br></td><td>YES: Key certification abnormal<br>NO: Key certification normal<br></td><td align="center">-<br></td></tr><tr><td>Number of Diagnosis Code<br></td><td>Number of code / Min.: 0, Max.: 255<br></td><td align="center">-<br></td><td align="center">Number of detected DTC<br></td></tr></table></p></li>
+<li><p><font class="ptxt">Enter the following menus: Body / Entry &amp; Start / Data List.</font><br><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="93%"><caption class="tbl-title"><span>Entry and Start&nbsp;
+					</span></caption><colgroup align="left" width="25%
+
+			"><col align=""></colgroup><colgroup align="left" width="25%
+
+			"><col align=""></colgroup><colgroup align="left" width="25%
+
+			"><col align=""></colgroup><colgroup align="left" width="25%
+
+			"><col align=""></colgroup><tr><td align="center">Tester Display<br></td><td align="center">Measurement Item/Range<br></td><td align="center">Normal Condition<br></td><td align="center">Diagnostic Note<br></td></tr><tr><td>Power Supply Open<br></td><td>Power supply open / OK or NG (Past)<br></td><td>OK: Power supply open occurs<br>NG (Past): Power open supply not occur<br></td><td align="center">-<br></td></tr><tr><td>Engine Start Request<br></td><td>Start request signal response / OK or NG<br></td><td>OK: Received<br>NG: Not received<br></td><td align="center">-<br></td></tr><tr><td>S Code Check<br></td><td>S code certification result / NG or OK<br></td><td>NG: S code certification result abnormal<br>OK: S code certification result normal<br></td><td align="center">-<br></td></tr><tr><td>L Code Check<br></td><td>L code certification result / NG or OK<br></td><td>NG: L code certification result abnormal<br>OK: L code certification result normal<br></td><td align="center">-<br></td></tr></table></p></li>
+<li><p><font class="ptxt">Enter the following menus: Body / Starting Control / Data List.</font><br><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="93%"><caption class="tbl-title"><span>Starting Control&nbsp;
+					</span></caption><colgroup align="left" width="25%
+
+			"><col align=""></colgroup><colgroup align="left" width="25%
+
+			"><col align=""></colgroup><colgroup align="left" width="25%
+
+			"><col align=""></colgroup><colgroup align="left" width="25%
+
+			"><col align=""></colgroup><tr><td align="center">Tester Display<br></td><td align="center">Measurement Item/Range<br></td><td align="center">Normal Condition<br></td><td align="center">Diagnostic Note<br></td></tr><tr><td>Engine Speed<br></td><td>Engine speed: Min.: 0 rpm, Max.: 16383.75 rpm<br></td><td>700 to 800 rpm: Idling<br></td><td align="center">-<br></td></tr></table></p></li></ol><br clear="all"><a name="RM11T0E___000014P0000012step"></a><table cellspacing="0" border="1" width="100%"><tr><td class="s1">ACTIVE TEST</td></tr></table><font class="ptxt"></font><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><dl class="reference"><dd class="reference">Using the intelligent tester to perform Active Tests allows relays, VSVs, actuators and other items to be operated without removing any parts. This non-intrusive functional inspection can be very useful because intermittent operation may be discovered before parts or wiring is disturbed. Performing Active Tests early in troubleshooting is one way to save diagnostic time. Data List information can be displayed while performing Active Tests.</dd></dl></p>
+<ol class="s2">
+<li><p><font class="ptxt">Connect the intelligent tester to the DLC3.</font><br></p></li>
+<li><p><font class="ptxt">Turn the engine switch on (IG).</font><br></p></li>
+<li><p><font class="ptxt">Turn the intelligent tester on.</font><br></p></li>
+<li><p><font class="ptxt">Enter the following menus: Body / Power Source Control / Active Test.</font><br></p></li>
+<li><p><font class="ptxt">Perform the Active Test according to the display on the intelligent tester.</font><br><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="93%"><caption class="tbl-title"><span>Power Source Control&nbsp;
+					</span></caption><colgroup align="center" width="25%
+
+			"><col align=""></colgroup><colgroup align="center" width="25%
+
+			"><col align=""></colgroup><colgroup align="center" width="25%
+
+			"><col align=""></colgroup><colgroup align="center" width="25%
+
+			"><col align=""></colgroup><tr><td>Tester Display<br></td><td>Test Part<br></td><td>Control Range<br></td><td>Diagnostic Note<br></td></tr><tr><td>Indicator Condition<br></td><td>Engine switch indicator<br></td><td>Green / Amber / No Sig<br></td><td>-<br></td></tr></table></p></li>
+<li><p><font class="ptxt">Enter the following menus: Body / Entry &amp; Start / Active Test.</font><br><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="93%"><caption class="tbl-title"><span>Entry and Start&nbsp;
+					</span></caption><colgroup align="center" width="25%
+
+			"><col align=""></colgroup><colgroup align="center" width="25%
+
+			"><col align=""></colgroup><colgroup align="center" width="25%
+
+			"><col align=""></colgroup><colgroup align="center" width="25%
+
+			"><col align=""></colgroup><tr><td>Tester Display<br></td><td>Test Part<br></td><td>Control Range<br></td><td>Diagnostic Note<br></td></tr><tr><td>Power / Engine Switch Light<br></td><td>Power source of engine switch light<br></td><td>ON / OFF<br></td><td>-<br></td></tr></table></p></li>
+<li><p><font class="ptxt">Enter the following menus: Body / Starting Control / Active Test.</font><br><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="93%"><caption class="tbl-title"><span>Starting Control&nbsp;
+					</span></caption><colgroup align="center" width="25%
+
+			"><col align=""></colgroup><colgroup align="center" width="25%
+
+			"><col align=""></colgroup><colgroup align="center" width="25%
+
+			"><col align=""></colgroup><colgroup align="center" width="25%
+
+			"><col align=""></colgroup><tr><td>Tester Display<br></td><td>Test Part<br></td><td>Control Range<br></td><td>Diagnostic Note<br></td></tr><tr><td>Active the Starter Relay<br></td><td>Starter relay<br></td><td>ON / OFF<br></td><td>-<br></td></tr></table></p></li></ol><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br></body></html>

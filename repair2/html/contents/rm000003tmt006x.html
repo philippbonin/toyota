@@ -1,0 +1,94 @@
+<html>
+  <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>Toyota TechDoc</title>
+  <link href ="../../css/contents.css" rel="stylesheet" type="text/css"></link>
+  <link href ="../../css/contents_p.css" rel="stylesheet" type="text/css" media="print"></link>
+  <script src="../../js/jaspa.js"></script>
+  </head>
+		<body onload="seePageAnchor()"><a name="RM000003TMT006X"></a><table width="100%" cellpadding="0"><tr><td width="93%"><h3>
+								DTC
+								 &nbsp;&nbsp; P1541 &nbsp;&nbsp; Brake Booster Sensor Circuit</h3></td><td style="display:none; vertical-align:top;" id="print_button" align="right"><a onClick="window.print();" href="#" class="printIcon"><img border="0" src="../../../../image/print.png"></a></td></tr></table><br clear="all"><a name="RM000003TMT006X_01"></a><h2>DESCRIPTION</h2><font class="ptxt">This description and the following Inspection Procedure are for DTC P1541 which is stored in the engine stop and start ECU. When the engine is stopped due to Stop and Start system control, no vacuum is supplied to the brake booster and the stored vacuum may be used up by depressing the brake pedal, resulting in insufficient brake force. To prevent this from occurring, if the vacuum drops below a threshold, the engine will be started.</font><br><font class="ptxt">To prevent inadequate brake force, if the vehicle speed exceeds a threshold, the engine will be started.</font><br><font class="ptxt">The vacuum sensor assembly is used to maintain a certain level of vacuum for system operation. If the vacuum sensor malfunctions, the engine will not be stopped.</font><br><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="98%"><colgroup align="center" width="20%
+
+			"><col align=""></colgroup><colgroup align="center" width="40%
+
+			"><col align=""></colgroup><colgroup align="center" width="40%
+
+			"><col align=""></colgroup><tr><td>DTC No.<br></td><td>DTC Detection Condition<br></td><td>Trouble Area<br></td></tr><tr><td>P1541<br></td><td align="left">The following condition is met (1 trip detection logic):<br><ol style="list-style-type: disc"><li class="itm">Vacuum does not change during brake pedal operation 3 times in a row.<br></li></ol></td><td align="left"><ol style="list-style-type: disc"><li class="itm">Vacuum sensor assembly<br></li><li class="itm">Brake booster<br></li><li class="itm">Brake booster hose (vacuum hose)<br></li><li class="itm">Engine stop and start ECU<br></li></ol></td></tr><tr><td>P1541<br></td><td align="left">All of the following conditions are met (1 trip detection logic):<br><ol style="list-style-type: disc"><li class="itm">Vehicle speed exceeds 30 km/h (18.6 mph) 9 times or more.<br></li><li class="itm">Engine running.<br></li><li class="itm">Vacuum change (difference between the maximum and minimum values) 0.3 kPa or less.<br></li></ol></td><td align="left"><ol style="list-style-type: disc"><li class="itm">Vacuum sensor assembly<br></li><li class="itm">Brake booster<br></li><li class="itm">Brake booster hose (vacuum hose)<br></li><li class="itm">Engine stop and start ECU<br></li></ol></td></tr></table><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><dl class="reference"><dd class="reference">DTCs for the Stop and Start system are not cleared even if the malfunction has been repaired. After repairing the malfunction, be sure to clear the DTCs (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000003TMI006X');return false;">Click here</a>).</dd></dl></p><br clear="all"><a name="RM11T0E___0000DJ80000011step"></a><table cellspacing="0" border="1" width="100%"><tr><td class="s1">After troubleshooting, perform the following steps to recheck for DTCs.</td></tr></table><font class="ptxt"></font><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><ol style="list-style-type: disc"><li class="atten4">If the ECM learned values have been cleared by disconnecting the battery or for another reason, Stop and Start system control will be prohibited until ECM learning completes.<br></li><li class="atten4">Allow the engine to idle for 3 minutes after the engine warms up and check that the engine speed is within 50 rpm of the target idle speed.<br></li></ol></p>
+<ol class="s2">
+<li><p><font class="ptxt">Connect the intelligent tester to the DLC3.</font><br></p></li>
+<li><p><font class="ptxt">Clear the DTCs (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000003TMI006X');return false;">Click here</a>).</font><br></p></li>
+<li><p><font class="ptxt">Start the engine and warm it up.</font><br></p></li>
+<li><p><font class="ptxt">Enter the following menus: Powertrain / Stop and Start / Data List / Brake Boost Pressure.</font><br></p></li>
+<li><p><font class="ptxt">Drive the vehicle at 30 km/h (18.6 mph) or more and stop the vehicle. Repeat this driving pattern 9 times to allow the brake booster vacuum to change.</font><br></p></li>
+<li><p><font class="ptxt">Stop the vehicle.</font><br></p></li>
+<li><p><font class="ptxt">Check that no DTCs are output (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000003TMI006X');return false;">Click here</a>).</font><br></p></li></ol><br clear="all"><a name="RM11T0E___0000DJ80000012step"></a><table cellspacing="0" border="1" width="100%"><tr><td class="s1">Check if the Stop and Start system operates normally.</td></tr></table><font class="ptxt"></font><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><dl class="reference"><dd class="reference">If the battery terminal has been disconnected, the ECO OFF indicator will be illuminated. In this case, drive the vehicle for 15 to 40 minutes to turn off the indicator.</dd></dl></p>
+<ol class="s2">
+<li><p><font class="ptxt">Warm up the engine.</font><br></p></li>
+<li><p><font class="ptxt">Turn the air conditioning system off.</font><br></p></li>
+<li><p><font class="ptxt">Drive the vehicle at 7 km/h (4.3 mph) or more.</font><br></p></li>
+<li><p><font class="ptxt">Stop the vehicle. Move the shift lever to neutral and release the clutch pedal.</font><br></p></li>
+<li><p><font class="ptxt">Check that the engine stops.</font><br></p></li>
+<li><p><font class="ptxt">Depress the clutch pedal and check that the engine restarts.</font><br></p></li>
+<li><p><font class="ptxt">After the repair, drive the vehicle to check for normal brake operation.</font><br></p></li></ol><br clear="all"><a name="RM000003TMT006X_02"></a><h2>WIRING DIAGRAM</h2><font class="ptxt">Refer to P1540 (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000003TMS006X_02');return false;">Click here</a>).</font><br><br clear="all"><a name="RM000003TMT006X_03"></a><h2>INSPECTION PROCEDURE</h2><p><dl class="caution"><dt class="cautionTitle">NOTICE:</dt><dt class="cautionTitle"></dt></dl><ol style="list-style-type: disc"><li class="atten3">If the engine stop and start ECU is being replaced, register the previously recorded number of starter operations into the new engine stop and start ECU (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000003TMN006X');return false;">Click here</a>).<br></li><li class="atten3">After the engine stop and start ECU is replaced or after an air conditioner kit is installed, clear the A/C information stored in the engine stop and start ECU (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000003TMN006X');return false;">Click here</a>).<br></li></ol></p><a name="RM000003TMT006X_04_0001"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">1.CHECK ANY OTHER DTCS OUTPUT</td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Connect the intelligent tester to the DLC3.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Turn the ignition switch to ON.</font><br></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Turn the tester on.</font><br></p></li></ol>
+<ol class="s2">
+<li value="4"><p><font class="ptxt">Enter the following menus: Powertrain / Stop and Start / DTC.</font><br></p></li></ol>
+<ol class="s2">
+<li value="5"><p><font class="ptxt">Check for other DTCs.</font><br><table border="1" cellspacing="0" cellpadding="2" width="45.6%"><caption class="tbl-title"><span>Result&nbsp;
+					</span></caption><colgroup align="" width="62%
+
+			"><col align=""></colgroup><colgroup align="" width="38%
+
+			"><col align=""></colgroup><tr><td align="center">Result<br></td><td align="center">Proceed to<br></td></tr><tr><td align="center">Other DTC is not output<br></td><td align="center">A<br></td></tr><tr><td align="center">Other DTC is output<br></td><td align="center">B<br></td></tr></table></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">B</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">GO TO DTC CHART (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000003TMC006X');return false;">Click here</a>)
+</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">A</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM000003TMT006X_04_0002"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">2.READ VALUE USING INTELLIGENT TESTER (BRAKE BOOST PRESSURE AND BRAKE NEGATIVE PRESSURE)</td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Connect the intelligent tester to the DLC3.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Start the engine. Wait for several minutes and stop the engine by turning the ignition switch off.</font><br></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Turn the ignition switch to ON.</font><br></p></li></ol>
+<ol class="s2">
+<li value="4"><p><font class="ptxt">Turn the tester on.</font><br></p></li></ol>
+<ol class="s2">
+<li value="5"><p><font class="ptxt">Enter the following menus: Powertrain / Stop and Start / Data List / Brake Boost Pressure.</font><br></p></li></ol>
+<ol class="s2">
+<li value="6"><p><font class="ptxt">Depress the brake pedal 5 times and read the changes in the following pressure value.</font><br><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><dl class="reference"><dd class="reference">The changes in the value can be determined by comparing the pressure value before and after the brake pedal is depressed 5 times.</dd></dl></p><p><dl class="spec"><dt class="spec">Standard:</dt><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><colgroup align="" width="33%
+
+			"><col align=""></colgroup><tr><td align="center">Tester Display<br></td><td align="center">Switch Condition<br></td><td align="center">Specified Condition<br></td></tr><tr><td align="center">Brake Boost Pressure<br></td><td><ol style="list-style-type: disc"><li class="itm">Ignition switch ON<br></li><li class="itm">Brake pedal depressed 5 times<br></li></ol></td><td align="center">Changes by 20 kPa (150 mmHg) or more<br></td></tr></table></dd></dl></p></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-next" style="border-right-width: 0px;">NG</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/next_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1"><a href="#RM000003TMT006X_04_0004">Go to step 3</a></td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-fin" style="border-bottom-width: 0px;">OK</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/fin_down.png"></td><td width="80%"><br></td></tr><tr><td colspan="2"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">USE SIMULATION METHOD TO CHECK (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000000UZ103WX');return false;">Click here</a>)
+&nbsp;
+										</td></tr></table></td></tr></table><br><a name="RM000003TMT006X_04_0004"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">3.INSPECT BRAKE BOOSTER HOSE</td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Check the brake booster hose for cracks and clogging (visually check).</font><br><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><dl class="reference"><dd class="reference">When the actual brake force is insufficient check the brake booster assembly.</dd></dl></p><p><dl class="spec"><dt class="spec">OK:</dt><dd class="spec">No cracks or clogging in the brake booster hose.<br></dd></dl></p></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">NG</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">REPLACE BRAKE BOOSTER HOSE</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">OK</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM000003TMT006X_04_0006"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">4.REPLACE VACUUM SENSOR ASSEMBLY</td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Replace the vacuum sensor assembly (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000003S2D005X');return false;">Click here</a>).</font><br></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">NEXT</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM000003TMT006X_04_0007"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">5.CONFIRM DTC</td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Connect the intelligent tester to the DLC3.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Clear the DTCs (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000003TMI006X');return false;">Click here</a>).</font><br></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Start the engine and warm it up.</font><br></p></li></ol>
+<ol class="s2">
+<li value="4"><p><font class="ptxt">Enter the following menus: Powertrain / Stop and Start / Data List / Brake Boost Pressure.</font><br></p></li></ol>
+<ol class="s2">
+<li value="5"><p><font class="ptxt">Drive the vehicle at 30 km/h (18.6 mph) or more and stop the vehicle. Repeat this driving pattern 9 times to allow the brake booster vacuum to change.</font><br></p></li></ol>
+<ol class="s2">
+<li value="6"><p><font class="ptxt">Stop the vehicle.</font><br></p></li></ol>
+<ol class="s2">
+<li value="7"><p><font class="ptxt">Check that no DTCs are output (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000003TMI006X');return false;">Click here</a>).</font><br><table border="1" cellspacing="0" cellpadding="2" width="45.6%"><caption class="tbl-title"><span>Result&nbsp;
+					</span></caption><colgroup align="" width="64%
+
+			"><col align=""></colgroup><colgroup align="" width="36%
+
+			"><col align=""></colgroup><tr><td align="center">Result<br></td><td align="center">Proceed to<br></td></tr><tr><td align="center">DTC is not output<br></td><td align="center">A<br></td></tr><tr><td align="center">DTC is output<br></td><td align="center">B<br></td></tr></table></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">B</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">REPLACE ENGINE STOP AND START ECU (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000003S2H005X');return false;">Click here</a>)
+</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-fin" style="border-bottom-width: 0px;">A</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/fin_down.png"></td><td width="80%"><br></td></tr><tr><td colspan="2"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">END&nbsp;
+										</td></tr></table></td></tr></table><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br></body></html>

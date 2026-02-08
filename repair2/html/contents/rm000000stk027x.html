@@ -1,0 +1,91 @@
+<html>
+  <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>Toyota TechDoc</title>
+  <link href ="../../css/contents.css" rel="stylesheet" type="text/css"></link>
+  <link href ="../../css/contents_p.css" rel="stylesheet" type="text/css" media="print"></link>
+  <script src="../../js/jaspa.js"></script>
+  </head>
+		<body onload="seePageAnchor()"><a name="RM000000STK027X"></a><table width="100%" cellpadding="0"><tr><td width="93%"><h3>
+								DTC
+								 &nbsp;&nbsp; B1412 &nbsp;&nbsp; Ambient Temperature Sensor Circuit</h3></td><td style="display:none; vertical-align:top;" id="print_button" align="right"><a onClick="window.print();" href="#" class="printIcon"><img border="0" src="../../../../image/print.png"></a></td></tr></table><p><h2>for Preparation <a href="#" onclick="openSeePage('ppr','RM000000STK027X');return false;">Click here</a></h2></p><br clear="all"><a name="RM000000STK027X_01"></a><h2>DESCRIPTION</h2><font class="ptxt">The ambient temperature sensor (thermistor assembly) is installed in the front part of the condenser to detect the ambient temperature and control the air conditioner. The sensor is connected to the combination meter assembly and detects fluctuations in the ambient temperature. This data is used for controlling the room temperature. The sensor sends a signal to the air conditioning amplifier via the combination meter assembly. The resistance of the ambient temperature sensor changes in accordance with the ambient temperature. As the temperature decreases, the resistance increases. As the temperature increases, the resistance decreases. </font><br><font class="ptxt">The combination meter assembly applies a voltage (5 V) to the ambient temperature sensor (thermistor assembly) and reads voltage changes as changes in the resistance of the ambient temperature sensor (thermistor assembly). The combination meter assembly sends the read signal to the air conditioning amplifier via CAN communications.</font><br><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="98%"><colgroup align="center" width="20%
+
+			"><col align=""></colgroup><colgroup align="center" width="40%
+
+			"><col align=""></colgroup><colgroup align="center" width="40%
+
+			"><col align=""></colgroup><tr><td>DTC No.<br></td><td>DTC Detection Condition<br></td><td>Trouble Area<br></td></tr><tr><td>B1412<br></td><td align="left"><ol style="list-style-type: disc"><li class="itm">Open or short in ambient temperature sensor circuit<br></li><li class="itm">Data communication from ambient temperature sensor interrupted<br></li></ol></td><td align="left"><ol style="list-style-type: disc"><li class="itm">Ambient temperature sensor (thermistor assembly)<br></li><li class="itm">Harness or connector between ambient temperature sensor (thermistor assembly) and combination meter assembly<br></li><li class="itm">Combination meter assembly<br></li><li class="itm">Air conditioning amplifier<br></li><li class="itm">CAN communication line<br></li></ol></td></tr></table><br clear="all"><a name="RM000000STK027X_02"></a><h2>WIRING DIAGRAM</h2><div class="full"><br><img src="../../img/e181437e01.png" name="E181437E01" alt="E181437E01" border="1" class="full"></div><br clear="all"><br clear="all"><a name="RM000000STK027X_03"></a><h2>INSPECTION PROCEDURE</h2><a name="RM000000STK027X_04_0020"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">1.READ VALUE USING INTELLIGENT TESTER (AMBIENT TEMPERATURE SENSOR)</td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Connect the intelligent tester to the DLC3.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Turn the ignition switch to ON.</font><br></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Turn the intelligent tester on.</font><br></p></li></ol>
+<ol class="s2">
+<li value="4"><p><font class="ptxt">Enter the following menus: Body / Combination Meter / Data List.</font><br></p></li></ol>
+<ol class="s2">
+<li value="5"><p><font class="ptxt">According to the display on the intelligent tester, read the Data List.</font><br><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="94.6%"><caption class="tbl-title"><span>Combination Meter&nbsp;
+					</span></caption><colgroup align="center" width="25%
+
+			"><col align=""></colgroup><colgroup align="center" width="25%
+
+			"><col align=""></colgroup><colgroup align="center" width="25%
+
+			"><col align=""></colgroup><colgroup align="center" width="25%
+
+			"><col align=""></colgroup><tr><td>Tester Display<br></td><td>Measurement Item/Range<br></td><td>Normal Condition<br></td><td>Diagnostic Note<br></td></tr><tr><td>Ambient Temperature Sensor<br></td><td>Ambient temperature sensor (Thermistor assembly) / <br>Min: -40&deg;C (-40&deg;F)<br>Max: 87.5&deg;C (189.5&deg;F)<br></td><td>Actual ambient temperature is displayed<br></td><td>-<br></td></tr></table></p></li></ol><p><dl class="spec"><dt class="spec">OK:</dt><dd class="spec">The display is as specified in the normal condition column.<br></dd></dl></p><br class="beforePng" clear="all"><table border="1" cellspacing="0" cellpadding="2" width="98%"><caption class="tbl-title"><span>Result&nbsp;
+					</span></caption><colgroup align="center" width="70%
+
+			"><col align=""></colgroup><colgroup align="center" width="30%
+
+			"><col align=""></colgroup><tr><td>Result<br></td><td>Proceed to<br></td></tr><tr><td>NG<br></td><td>A<br></td></tr><tr><td>OK (When troubleshooting according to Problem Symptoms Table)<br></td><td>B<br></td></tr><tr><td>OK (When trouble shooting according to the DTC output)<br></td><td>C<br></td></tr></table><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">B</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">PROCEED TO NEXT SUSPECTED AREA SHOWN IN PROBLEM SYMPTOMS TABLE (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000001M2W01UX');return false;">Click here</a>)
+</td></tr></table></td></tr><tr><td height="4px"></td></tr><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-next" style="border-right-width: 0px;">C</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/next_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1"><a href="#RM000000STK027X_04_0035">Go to step 4</a></td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">A</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM000000STK027X_04_0021"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">2.INSPECT AMBIENT TEMPERATURE SENSOR (THERMISTOR ASSEMBLY)</td></tr></table>
+<ol class="s2"><br clear="all" class="beforePng"><br clear="all" class="beforePng"><table class="float"><tr><td><img src="../../img/e118395e40.png" name="E118395E40" alt="E118395E40" border="1" class="half"><br></td></tr></table>
+<li value="1"><p><font class="ptxt">Remove the ambient temperature sensor (thermistor assembly).</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Measure the resistance according to the value(s) in the table below.</font><br><p><dl class="spec"><dt class="spec">Standard Resistance:</dt><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><tr><td>Tester Connection<br></td><td>Condition<br></td><td>Specified Condition<br></td></tr><tr><td rowspan="11">1 - 2<br></td><td>10&deg;C (50&deg;F)<br></td><td>3.00 to 3.73 kΩ<br></td></tr><tr><td>15&deg;C (59&deg;F)<br></td><td>2.45 to 2.88 kΩ<br></td></tr><tr><td>20&deg;C (68&deg;F)<br></td><td>1.95 to 2.30 kΩ<br></td></tr><tr><td>25&deg;C (77&deg;F)<br></td><td>1.60 to 1.80 kΩ<br></td></tr><tr><td>30&deg;C (86&deg;F)<br></td><td>1.28 to 1.47 kΩ<br></td></tr><tr><td>35&deg;C (95&deg;F)<br></td><td>1.00 to 1.22 kΩ<br></td></tr><tr><td>40&deg;C (104&deg;F)<br></td><td>0.80 to 1.00 kΩ<br></td></tr><tr><td>45&deg;C (113&deg;F)<br></td><td>0.65 to 0.85 kΩ<br></td></tr><tr><td>50&deg;C (122&deg;F)<br></td><td>0.50 to 0.70 kΩ<br></td></tr><tr><td>55&deg;C (131&deg;F)<br></td><td>0.44 to 0.60 kΩ<br></td></tr><tr><td>60&deg;C (140&deg;F)<br></td><td>0.36 to 0.50 kΩ<br></td></tr></table></dd></dl></p><p><dl class="caution"><dt class="cautionTitle">NOTICE:</dt><dt class="cautionTitle"></dt></dl><ol style="list-style-type: disc"><li class="atten3">Even slightly touching the sensor may change the resistance value. Be sure to hold the connector of the sensor.<br></li><li class="atten3">When measuring, the sensor temperature must be the same as the ambient temperature.<br></li></ol></p><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><dl class="reference"><dd class="reference">As the temperature increases, the resistance decreases (see the graph).</dd></dl></p></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Reinstall the ambient temperature sensor (thermistor assembly).</font><br></p></li></ol><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">NG</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">REPLACE AMBIENT TEMPERATURE SENSOR (THERMISTOR ASSEMBLY) (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000003VZP000X');return false;">Click here</a>)
+</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">OK</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM000000STK027X_04_0022"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">3.CHECK HARNESS AND CONNECTOR (AMBIENT TEMPERATURE SENSOR  - COMBINATION METER ASSEMBLY)</td></tr></table>
+<ol class="s2"><br clear="all" class="beforePng"><br clear="all" class="beforePng"><table class="float"><tr><td><img src="../../img/e120284e02.png" name="E120284E02" alt="E120284E02" border="1" class="half"><br></td></tr></table>
+<li value="1"><p><font class="ptxt">Disconnect the A25 ambient temperature sensor (thermistor assembly) connector.</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Disconnect the D1 combination meter assembly connector.</font><br></p></li></ol>
+<ol class="s2">
+<li value="3"><p><font class="ptxt">Measure the resistance according to the value(s) in the table below.</font><br><p><dl class="spec"><dt class="spec">Standard Resistance:</dt><dd class="spec"><table border="1" cellspacing="0" cellpadding="2" width="43.2%"><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><colgroup align="center" width="33%
+
+			"><col align=""></colgroup><tr><td>Tester Connection<br></td><td>Condition<br></td><td>Specified Condition<br></td></tr><tr><td>D1-4 (TX1-) - A25-2<br></td><td>Always<br></td><td>Below 1 Ω<br></td></tr><tr><td>D1-23 (TX1+) - A25-1<br></td><td>Always<br></td><td>Below 1 Ω<br></td></tr><tr><td>D1-4 (TX1-) - Body ground<br></td><td>Always<br></td><td>10 kΩ or higher<br></td></tr><tr><td>D1-23 (TX1+) - Body ground<br></td><td>Always<br></td><td>10 kΩ or higher<br></td></tr></table></dd></dl></p></p></li></ol>
+<ol class="s2">
+<li value="4"><p><font class="ptxt">Reconnect the ambient temperature sensor (thermistor assembly) connector.</font><br></p></li></ol>
+<ol class="s2">
+<li value="5"><p><font class="ptxt">Reconnect the combination meter assembly connector.</font><br></p></li></ol><table border="1" cellspacing="0" cellpadding="2" width="48%"><caption class="tbl-title"><span>Text in Illustration&nbsp;
+					</span></caption><colgroup align="center" width="20%
+
+			"><col align=""></colgroup><colgroup align="center" width="80%
+
+			"><col align="right"></colgroup><tr><td>*1<br></td><td align="left">Front view of wire harness connector<br>(to Ambient Temperature Sensor (Thermistor Assembly))<br></td></tr><tr><td>*2<br></td><td align="left">Rear view of wire harness connector<br>(to Combination Meter Assembly)<br></td></tr></table><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">NG</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">REPAIR OR REPLACE HARNESS OR CONNECTOR</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-fin" style="border-bottom-width: 0px;">OK</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/fin_down.png"></td><td width="80%"><br></td></tr><tr><td colspan="2"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">REPLACE COMBINATION METER ASSEMBLY (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000001RH4009X');return false;">Click here</a>)
+&nbsp;
+										</td></tr></table></td></tr></table><br><a name="RM000000STK027X_04_0035"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">4.REPLACE COMBINATION METER ASSEMBLY</td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Replace the combination meter assembly (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000001RH4009X');return false;">Click here</a>).</font><br></p></li></ol><p><dl class="reference"><dt class="referenceTitle">HINT:</dt><dt class="referenceTitle"></dt></dl><dl class="reference"><dd class="reference">Since the combination meter assembly cannot be inspected while it is removed from the vehicle, replace the combination meter assembly with a normal one and check that the condition returns to normal.</dd></dl></p><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-next" style="border-bottom-width: 0px;">NEXT</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/next_down.png"></td><td width="80%"><br></td></tr></table><br><a name="RM000000STK027X_04_0036"></a><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">5.CHECK FOR DTC</td></tr></table>
+<ol class="s2">
+<li value="1"><p><font class="ptxt">Clear the DTC (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000001GUF02HX');return false;">Click here</a>).</font><br></p></li></ol>
+<ol class="s2">
+<li value="2"><p><font class="ptxt">Check for DTCs (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000001GUF02HX');return false;">Click here</a>).</font><br></p></li></ol><table border="1" cellspacing="0" cellpadding="2" width="48%"><caption class="tbl-title"><span>Result&nbsp;
+					</span></caption><colgroup align="center" width="50%
+
+			"><col align=""></colgroup><colgroup align="center" width="50%
+
+			"><col align=""></colgroup><tr><td>Result<br></td><td>Proceed<br></td></tr><tr><td>DTC B1412 is not output<br></td><td>A<br></td></tr><tr><td>DTC B1412 is output<br></td><td>B<br></td></tr></table><br clear="all"><table cellpadding="4" cellspacing="0" border="0" width="96%"><tr><td width="50%"><table height="25" cellpadding="0" cellspacing="0" border="0" width="100%"><tr><td width="60%"><br></td><td class="diag-fin" style="border-right-width: 0px;">B</td><td align="left" width="13"><img width="13" height="100%" src="../../../../image/fin_right.png"></td></tr></table></td><td width="50%"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">REPLACE AIR CONDITIONING AMPLIFIER (<a href="#" onclick="javascript:openSeePage('seepage', 'RM000003TQ2000X');return false;">Click here</a>)
+</td></tr></table></td></tr><tr><td height="4px"></td></tr></table><table cellpadding="0" cellspacing="0" border="0" width="96%"><tr><td width="20%" class="diag-fin" style="border-bottom-width: 0px;">A</td><td width="80%"><br></td></tr><tr><td valign="top" align="center" width="20%"><img height="13" width="100%" src="../../../../image/fin_down.png"></td><td width="80%"><br></td></tr><tr><td colspan="2"><table cellpadding="2" cellspacing="0" border="1" width="100%"><tr><td class="s1">END&nbsp;
+										</td></tr></table></td></tr></table><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br></body></html>
